@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RimefellerCrafting.labelShort>ressources</RimefellerCrafting.labelShort>
+  <RimefellerCrafting.pawnLabel>Opérateur de console de ressources</RimefellerCrafting.pawnLabel>
+  <RimefellerCrafting.gerundLabel>consoles de ressources</RimefellerCrafting.gerundLabel>
+  <RimefellerCrafting.description>Utiliser les consoles de ressources de Rimefeller.</RimefellerCrafting.description>
+  <RimefellerCrafting.verb>Utiliser</RimefellerCrafting.verb>
+</LanguageData>

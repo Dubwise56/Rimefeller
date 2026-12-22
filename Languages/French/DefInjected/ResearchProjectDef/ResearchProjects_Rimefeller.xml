@@ -1,47 +1,49 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <OilDrilling.label>Forage du pétrole</OilDrilling.label>
-  <OilDrilling.description>Forer des puits de pétrole, c'est le début de l'Or Noir.</OilDrilling.description>
+  <OilDrilling.label>forage pétrolier</OilDrilling.label>
+  <OilDrilling.description>Vous permet de forer des puits de pétrole.</OilDrilling.description>
 
-  <DeepOilWells.label>Puits profonds</DeepOilWells.label>
-  <DeepOilWells.description>Forer des puits plus profonds pour accéder à de nouveaux plus grands réservoirs de pétrole.</DeepOilWells.description>
+  <DeepOilWells.label>puits profonds</DeepOilWells.label>
+  <DeepOilWells.description>Vous permet de forer des puits plus profonds, pour accéder à de nouveaux gisements de pétrole plus grands.</DeepOilWells.description>
 
-  <ChemfuelRefining.label>Raffinage en chemfuel</ChemfuelRefining.label>
-  <ChemfuelRefining.description>Affiner le pétrole brut en chemfuel liquide, destiné à être stocké dans des réservoirs.</ChemfuelRefining.description>
+  <ChemfuelRefining.label>raffinage de chemfuel</ChemfuelRefining.label>
+  <ChemfuelRefining.description>Vous permet de raffiner le pétrole brut en chemfuel, stocké dans des réservoirs de chemfuel.</ChemfuelRefining.description>
 
-  <NeutroamineProduction.label>Neutroamine</NeutroamineProduction.label>
-  <NeutroamineProduction.description>Produire de la neutroamine à partir de chemfuel liquide, utilisé pour la fabrication de médicaments.</NeutroamineProduction.description>
+  <NeutroamineProduction.label>neutroamine</NeutroamineProduction.label>
+  <NeutroamineProduction.description>Vous permet de produire, à partir du chemfuel stocké, de la neutroamine, qui sert à fabriquer des médicaments.</NeutroamineProduction.description>
 
-  <SynthyleneProduction.label>Synthylène</SynthyleneProduction.label>
-  <SynthyleneProduction.description>Produire l'un des matériaux de construction générique : Le synthylène. Avec de multiples couleurs disponible ! Il se produit à partir de Chemfuel liquide.</SynthyleneProduction.description>
+  <SynthyleneProduction.label>synthylène</SynthyleneProduction.label>
+  <SynthyleneProduction.description>Vous permet de produire, à partir du chemfuel stocké, du synthylène, un matériau de construction générique.</SynthyleneProduction.description>
 
-  <Napalm.label>Napalm</Napalm.label>
-  <Napalm.description>Gelée collante hautement inflammable utilisée dans les bombes incendiaires, composée de chemfuel liquide, épaissi avec du synthylène.</Napalm.description>
+  <Napalm.label>napalm</Napalm.label>
+  <Napalm.description>Une gelée collante très inflammable utilisée dans les bombes incendiaires, faite de chemfuel épaissi avec du synthylène.</Napalm.description>
 
-  <ArtificialFloors.label>Lino</ArtificialFloors.label>
-  <ArtificialFloors.description>Produire du lino en synthylène.</ArtificialFloors.description>
+  <ArtificialFloors.label>sols artificiels</ArtificialFloors.label>
+  <ArtificialFloors.description>Vous permet de fabriquer des sols artificiels en synthylène.</ArtificialFloors.description>
 
-  <SynthyleneComponents.label>Composants en synthylène</SynthyleneComponents.label>
-  <SynthyleneComponents.description>Étendez vos réserves d’acier en fabriquant des composants avec un mélange de synthylène et d’acier.</SynthyleneComponents.description>
+  <SynthyleneComponents.label>composants en synthylène</SynthyleneComponents.label>
+  <SynthyleneComponents.description>Vous permet d'économiser vos réserves d'acier en fabriquant des composants avec du synthylène et de l'acier.</SynthyleneComponents.description>
 
-  <SynthreadProduction.label>Synthétique</SynthreadProduction.label>
-  <SynthreadProduction.description>Produire du synthétique à base de chemfuel liquide.</SynthreadProduction.description>
+  <SynthreadProduction.label>synthé</SynthreadProduction.label>
+  <SynthreadProduction.description>Vous permet de produire du synthé à partir du chemfuel stocké.</SynthreadProduction.description>
 
-  <SynthamideProduction.label>Synthamide</SynthamideProduction.label>
-  <SynthamideProduction.description>Produire de la synthamide, les fibres de la synthamide sont des fibres synthétiques résistantes à la chaleur et robustes, elles peuvent être utilisées pour créer des vêtements très durables.</SynthamideProduction.description>
+  <SynthamideProduction.label>synthamide</SynthamideProduction.label>
+  <SynthamideProduction.description>Vous permet de produire du synthamide. Ses fibres synthétiques, solides et résistantes à la chaleur, servent à fabriquer des vêtements très durables.</SynthamideProduction.description>
   
-  <SynthamideCompositeProduction.label>Synthamide Composite</SynthamideCompositeProduction.label>
-  <SynthamideCompositeProduction.description>Produire de la Synthamide Composite, un matériau composite "space-tech" ultra badasse, Très duable et résistant au feu, de poids léger, constitué d’une matrice de synthylène renforcée avec des fibres de synthamide.</SynthamideCompositeProduction.description>
-  <SynthamideCompositeProduction.discoveredLetterTitle>Synthamide Composite</SynthamideCompositeProduction.discoveredLetterTitle>
-  <SynthamideCompositeProduction.discoveredLetterText>Vous pouvez maintenant produire de la Synthamide composite ! fabriquez un composite non durci sur un banc de fabrication, construisez un autoclave, puis chargez le composite non durci dans l'autoclave pour le durcir.</SynthamideCompositeProduction.discoveredLetterText>
+  <SynthamideCompositeProduction.label>composite de synthamide</SynthamideCompositeProduction.label>
+  <SynthamideCompositeProduction.description>Vous permet de produire du composite de synthamide, un matériau de l'ère spatiale très solide, léger et résistant au feu, fait d'une matrice de synthylène renforcée par des fibres de synthamide.</SynthamideCompositeProduction.description>
+  <SynthamideCompositeProduction.discoveredLetterTitle>Composite de synthamide</SynthamideCompositeProduction.discoveredLetterTitle>
+  <SynthamideCompositeProduction.discoveredLetterText>Vous pouvez maintenant produire du composite de synthamide ! Fabriquez d'abord du composite non durci à un atelier de fabrication, construisez un autoclave, puis chargez-y le composite non durci pour le durcir.</SynthamideCompositeProduction.discoveredLetterText>
   
-  <PlasteelProduction.label>Plastacier</PlasteelProduction.label>
-  <PlasteelProduction.description>Découvrez les secrets de la fabrication du Plastacier.</PlasteelProduction.description>
-  <PlasteelProduction.discoveredLetterTitle>Plastacier</PlasteelProduction.discoveredLetterTitle>
-  <PlasteelProduction.discoveredLetterText>Vous pouvez maintenant produire Plastacier! Fabriquez du Plastacier non durci sur un banc de fabrication, construisez un autoclave, puis réglez-le sur le mode de polymérisation du plasteel.</PlasteelProduction.discoveredLetterText>
+  <PlasteelProduction.label>plastacier</PlasteelProduction.label>
+  <PlasteelProduction.description>Découvrez les secrets de la fabrication du plastacier.</PlasteelProduction.description>
+  <PlasteelProduction.discoveredLetterTitle>Production de plastacier</PlasteelProduction.discoveredLetterTitle>
+  <PlasteelProduction.discoveredLetterText>Vous pouvez maintenant produire du plastacier ! Fabriquez du plastacier non durci à un atelier de fabrication, construisez un autoclave, puis réglez-le sur le durcissement du plastacier.</PlasteelProduction.discoveredLetterText>
   
-  <HyperweaveProduction.label>Hyperfibre</HyperweaveProduction.label>
+  <HyperweaveProduction.label>hyperfibre</HyperweaveProduction.label>
   <HyperweaveProduction.description>Découvrez les secrets de la fabrication de l'hyperfibre.</HyperweaveProduction.description>
 
+  <SynthyleneAdvComponents.label>composants avancés en synthylène</SynthyleneAdvComponents.label>
+  <SynthyleneAdvComponents.description>Vous permet d'économiser vos réserves d'acier en fabriquant des composants avancés avec du synthylène.</SynthyleneAdvComponents.description>
 </LanguageData>

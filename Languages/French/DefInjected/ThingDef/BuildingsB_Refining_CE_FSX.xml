@@ -3,7 +3,7 @@
 
   <!-- Should not show up by default; an xpath patch will enable this only if Combat Extended is running -->
 
-  <CombatExtendedFsxRefiner.label>Raffinerie de FSX</CombatExtendedFsxRefiner.label>
-  <CombatExtendedFsxRefiner.description>Transforme le carburant en FSX, produit chimique hautement explosif utilisé dans diverses applications industrielles et militaires.</CombatExtendedFsxRefiner.description>
+  <CombatExtendedFsxRefiner.label>raffinerie de FSX</CombatExtendedFsxRefiner.label>
+  <CombatExtendedFsxRefiner.description>Transforme le chemfuel en FSX, un explosif puissant aux nombreux usages industriels et militaires.</CombatExtendedFsxRefiner.description>
   
 </LanguageData>

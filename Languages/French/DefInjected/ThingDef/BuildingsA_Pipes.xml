@@ -3,26 +3,28 @@
 
   <!-- Pipes -->
 
-  <Filth_OilSlick.label>Nappe de pétrole</Filth_OilSlick.label>
-  <Filth_OilSlick.description>Une flaque d'huile inflammable.</Filth_OilSlick.description>
+  <Filth_OilSlick.label>nappe de pétrole</Filth_OilSlick.label>
+  <Filth_OilSlick.description>Une flaque de pétrole inflammable.</Filth_OilSlick.description>
   <Filth_OilSlick.comps.CompUsable.useLabel>Enflammer</Filth_OilSlick.comps.CompUsable.useLabel>
 
-  <Filth_NapalmTrail.label>Sentier de napalm</Filth_NapalmTrail.label>
-  <Filth_NapalmTrail.description>Un sentier de napalm</Filth_NapalmTrail.description>
+  <Filth_NapalmTrail.label>traînée de napalm</Filth_NapalmTrail.label>
+  <Filth_NapalmTrail.description>Une traînée de napalm.</Filth_NapalmTrail.description>
   <Filth_NapalmTrail.comps.CompUsable.useLabel>Enflammer</Filth_NapalmTrail.comps.CompUsable.useLabel>
   
-  <NapalmBomb.label>Bombe de napalm</NapalmBomb.label>
-  <NapalmBomb.description>Une bombe de napalm, attention : prévenez les pompiers !</NapalmBomb.description>
+  <NapalmBomb.label>bombe au napalm</NapalmBomb.label>
+  <NapalmBomb.description>Un engin explosif puissant rempli de napalm.</NapalmBomb.description>
   <NapalmBomb.comps.CompUsable.useLabel>Enflammer</NapalmBomb.comps.CompUsable.useLabel>
 
-  <SparkGrid.label>Grille à étincelle</SparkGrid.label>
-  <SparkGrid.description>Enflamme les objets inflammables tels que le napalm lorsqu'il est alimenté.</SparkGrid.description>
+  <SparkGrid.label>grille à étincelles</SparkGrid.label>
+  <SparkGrid.description>Une fois alimentée, enflamme les matières inflammables comme le napalm.</SparkGrid.description>
 
-  <OilPipeline.label>Oléoduc</OilPipeline.label>
-  <OilPipeline.description>Un tuyau pour transporter le pétrole</OilPipeline.description>
+  <OilPipeline.label>oléoduc</OilPipeline.label>
+  <OilPipeline.description>Un conduit qui relie les installations pétrolières.</OilPipeline.description>
 
-  <pipelineValve.label>vanne d'Oléoduc</pipelineValve.label>
-  <pipelineValve.description>Ouvre ou ferme les connexions entre les Oléoduc</pipelineValve.description>
+  <pipelineValve.label>vanne d'oléoduc</pipelineValve.label>
+  <pipelineValve.description>Ouvre ou ferme la liaison entre des oléoducs.</pipelineValve.description>
 
 
+  <OilPipelineHidden.label>oléoduc (caché)</OilPipelineHidden.label>
+  <OilPipelineHidden.description>Un conduit qui relie les installations pétrolières. Invisible une fois construit.</OilPipelineHidden.description>
 </LanguageData>
