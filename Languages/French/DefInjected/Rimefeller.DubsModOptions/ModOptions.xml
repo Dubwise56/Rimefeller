@@ -6,9 +6,19 @@
   <OilPipeVisibility.options.2.label>Toujours visible</OilPipeVisibility.options.2.label>
   <OilPipeVisibility.options.3.label>Tuyau toujours visible au sol</OilPipeVisibility.options.3.label>
   
-  <CrudeToFuelRatio.label>Ratio carburant / brut</CrudeToFuelRatio.label>
-  <OilPumpCapacity.label>Capacité des puits de pétrole</OilPumpCapacity.label>
-  <OilRegenRate.label>Ratio de régénération du réservoir de pétrole</OilRegenRate.label>
-  <OilGridCapacity.label>Limite de déversement d'hydrocarbures par cellule</OilGridCapacity.label>
+  <CrudeToFuelRatio.label>Ratio brut / chemfuel</CrudeToFuelRatio.label>
+  <OilPumpCapacity.label>Capacité des puits</OilPumpCapacity.label>
+  <OilRegenRate.label>Régénération des gisements</OilRegenRate.label>
+  <OilGridCapacity.label>Pétrole déversé max. par case</OilGridCapacity.label>
   
+  <CrudeToFuelRatio.options.0.label>Triche</CrudeToFuelRatio.options.0.label>
+  <OilPumpCapacity.options.0.label>Triche</OilPumpCapacity.options.0.label>
+  <OilRegenRate.options.0.label>Triche</OilRegenRate.options.0.label>
+  <OilGridCapacity.options.0.label>Triche</OilGridCapacity.options.0.label>
+  <OilGridCapacity.options.1.label>Bébé</OilGridCapacity.options.1.label>
+  <OilGridCapacity.options.2.label>Facile</OilGridCapacity.options.2.label>
+  <OilGridCapacity.options.3.label>Normal</OilGridCapacity.options.3.label>
+  <OilGridCapacity.options.4.label>Défi</OilGridCapacity.options.4.label>
+  <OilGridCapacity.options.5.label>Vicieux</OilGridCapacity.options.5.label>
+  <OilGridCapacity.options.6.label>Extrême</OilGridCapacity.options.6.label>
 </LanguageData>

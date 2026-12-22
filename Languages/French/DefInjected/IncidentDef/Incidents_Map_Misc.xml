@@ -1,14 +1,13 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <OilSpill.label>Marée noire</OilSpill.label>
-  <OilSpill.letterlabel>Marée noire</OilSpill.letterlabel>
+  <OilSpill.label>marée noire</OilSpill.label>
   <OilSpill.letterLabel>Marée noire</OilSpill.letterLabel>
-  <OilSpill.letterText>Un tronçon de pipeline s'est rompu et du pétrole s'est déversé. Le pétrole peut être nettoyé à l'aide de l'indicateur de pétrole propre.</OilSpill.letterText>
+  <OilSpill.letterText>Une section d'oléoduc s'est rompue et du pétrole s'est déversé. Vous pouvez désigner le pétrole à nettoyer avec l'ordre « Nettoyer le pétrole ».</OilSpill.letterText>
 
-  <DrillQuake.label>Tremblements</DrillQuake.label>
+  <DrillQuake.label>secousses</DrillQuake.label>
   <DrillQuake.description>Tremblements</DrillQuake.description>
-  <DrillQuake.letterLabel>Tremblements</DrillQuake.letterLabel>
-  <DrillQuake.letterText>Les forages pétroliers excessifs ont provoqué l'instabilité du sol</DrillQuake.letterText>
+  <DrillQuake.letterLabel>Secousses</DrillQuake.letterLabel>
+  <DrillQuake.letterText>Des forages pétroliers excessifs ont rendu le sol instable.</DrillQuake.letterText>
     
 </LanguageData>

@@ -1,24 +1,24 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <EmptyAutoclave.label>Autoclave vide</EmptyAutoclave.label>
-  <EmptyAutoclave.verb>Vider l'autoclave</EmptyAutoclave.verb>
-  <EmptyAutoclave.gerund>Vide l'autoclave</EmptyAutoclave.gerund>
+  <EmptyAutoclave.label>vider un autoclave</EmptyAutoclave.label>
+  <EmptyAutoclave.verb>vider l'autoclave</EmptyAutoclave.verb>
+  <EmptyAutoclave.gerund>vide l'autoclave</EmptyAutoclave.gerund>
 
-  <FillAutoclave.label>Autoclave plein</FillAutoclave.label>
-  <FillAutoclave.verb>Remplir l'autoclave</FillAutoclave.verb>
-  <FillAutoclave.gerund>Rempli l'autoclave</FillAutoclave.gerund>
+  <FillAutoclave.label>remplir un autoclave</FillAutoclave.label>
+  <FillAutoclave.verb>remplir l'autoclave</FillAutoclave.verb>
+  <FillAutoclave.gerund>remplit l'autoclave</FillAutoclave.gerund>
 
-  <CleanOil.label>Pétrole Propre</CleanOil.label>
-  <CleanOil.verb>Nettoyer le pétrole</CleanOil.verb>
-  <CleanOil.gerund>Nettoie le pétrole</CleanOil.gerund>
+  <CleanOil.label>nettoyer le pétrole</CleanOil.label>
+  <CleanOil.verb>nettoyer le pétrole</CleanOil.verb>
+  <CleanOil.gerund>nettoie le pétrole</CleanOil.gerund>
 
-  <SuperviseDrilling.label>Forage superviser</SuperviseDrilling.label>
-  <SuperviseDrilling.verb>Superviser le forage</SuperviseDrilling.verb>
-  <SuperviseDrilling.gerund>Supervise le forage</SuperviseDrilling.gerund>
+  <SuperviseDrilling.label>superviser un forage</SuperviseDrilling.label>
+  <SuperviseDrilling.verb>superviser</SuperviseDrilling.verb>
+  <SuperviseDrilling.gerund>supervise</SuperviseDrilling.gerund>
 
-  <OperateResourceConsole.label>Console de ressources Utiliser</OperateResourceConsole.label>
-  <OperateResourceConsole.verb>Utiliser la console de ressources</OperateResourceConsole.verb>
-  <OperateResourceConsole.gerund>Utilise la console de ressources</OperateResourceConsole.gerund>
+  <OperateResourceConsole.label>utiliser une console de ressources</OperateResourceConsole.label>
+  <OperateResourceConsole.verb>utiliser</OperateResourceConsole.verb>
+  <OperateResourceConsole.gerund>utilise</OperateResourceConsole.gerund>
 
 </LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AutoclaveEmpty>Vide, contient jusqu'à {0} {1}</AutoclaveEmpty>
+  <AutoclaveContains>Contient {0} / {1} {2}</AutoclaveContains>
+  <AutoclaveProgress>Durcissement : {0}</AutoclaveProgress>
+  <AutoclaveCured>Durci : {0} {1}, à retirer</AutoclaveCured>
+</LanguageData>

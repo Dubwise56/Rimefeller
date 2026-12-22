@@ -1,91 +1,93 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <LanguageData>
   
-  <CommandDesignateOpenCloseValveLabelRimefeller>Basculer la valve</CommandDesignateOpenCloseValveLabelRimefeller>
-  <CommandDesignateOpenCloseValveDescRimefeller>Basculer la valve entre ouvert et Fermée</CommandDesignateOpenCloseValveDescRimefeller>
-  <ValveClosedRimefeller>Valve Fermée</ValveClosedRimefeller>
+  <CommandDesignateOpenCloseValveLabelRimefeller>Actionner la vanne</CommandDesignateOpenCloseValveLabelRimefeller>
+  <CommandDesignateOpenCloseValveDescRimefeller>Ouvre ou ferme la vanne</CommandDesignateOpenCloseValveDescRimefeller>
+  <ValveClosedRimefeller>Vanne fermée</ValveClosedRimefeller>
 
-  <NoUncuredPlasteel>Pas de plastacier non solide</NoUncuredPlasteel>
-  <NoUncuredSynthamide>Pas de synthamide non solide</NoUncuredSynthamide>
-  <CantModeAutoclave>Impossible de changer de mode pendant le processus de solidification</CantModeAutoclave>
-  <CuringTime>Temps de solidification: {0}</CuringTime>
+  <NoUncuredPlasteel>Pas de plastacier non durci</NoUncuredPlasteel>
+  <NoUncuredSynthamide>Pas de synthamide non durci</NoUncuredSynthamide>
+  <CantModeAutoclave>Impossible de changer de mode pendant le durcissement</CantModeAutoclave>
+  <CuringTime>Temps de durcissement : {0}</CuringTime>
   
   <PickCompositeColour>Choisissez la couleur</PickCompositeColour>
   <PickCompositeColourDesc>Choisissez la couleur du composite de synthamide solide</PickCompositeColourDesc>
-  <PickSynthyleneColour>Choix de couleur du Synthylène</PickSynthyleneColour>
-  <PickSynthyleneColourDesc>Choisissez la couleur du Synthylène</PickSynthyleneColourDesc>
+  <PickSynthyleneColour>Couleur du synthylène</PickSynthyleneColour>
+  <PickSynthyleneColourDesc>Choisissez la couleur du synthylène produit par cette raffinerie</PickSynthyleneColourDesc>
   
-  <CurePlasteel>Traitement du plastacier</CurePlasteel>
-  <CureComposite>Traitement du Composite</CureComposite>
-  <CommandCompositeModeDesc>Basculer entre polymérisation en Plastacier ou en composite dans cet autoclave</CommandCompositeModeDesc>
+  <CurePlasteel>Durcir du plastacier</CurePlasteel>
+  <CureComposite>Durcir du composite</CureComposite>
+  <CommandCompositeModeDesc>Choisit si cet autoclave durcit du plastacier ou du composite</CommandCompositeModeDesc>
 
-  <FuelStorage>Stockage de carburant: {0} / {1}L</FuelStorage>
-  <TotalFuelStorage>Stockage de carburant canalisé: {0}L</TotalFuelStorage>
+  <FuelStorage>Chemfuel stocké : {0} / {1} L</FuelStorage>
+  <TotalFuelStorage>Chemfuel stocké raccordé : {0} L</TotalFuelStorage>
 
-  <DrillingPhase>Puits de forage</DrillingPhase>
-  <DrillingPhaseDesc>Le puits avec pétrole de construction doit être surveillé jusqu'à la fin.\n\n Un maximum de trois colons peuvent superviser le forage en même temps pour accélérer le processus. \n\nProgrès: {0}</DrillingPhaseDesc>
+  <DrillingPhase>Forage du puits de pétrole</DrillingPhase>
+  <DrillingPhaseDesc>Le derrick est construit, mais il reste à forer le puits.\n\nUn colon ayant la compétence de minage doit superviser le forage jusqu'à la fin.\n\nJusqu'à 3 colons peuvent superviser le forage en même temps pour l'accélérer.\n\nProgression : {0}</DrillingPhaseDesc>
   
-  <OilStorage>Stockage du pétrole: {0} / {1}L</OilStorage>
-  <WellPressure>Pression des puits: x{0}</WellPressure>
-  <OilWellCapacity>Capacité de puits: {0} L/Jour</OilWellCapacity>
-  <TotalOilStorage>Stockage du pétrole par canalisation: {0} L</TotalOilStorage>
-  <PipedOilPumpCapacity>Capacité canalisée: {0} L/Jour</PipedOilPumpCapacity>
+  <OilStorage>Pétrole stocké : {0} / {1} L</OilStorage>
+  <WellPressure>Pression du puits : x{0}</WellPressure>
+  <OilWellCapacity>Capacité du puits : {0} L/jour</OilWellCapacity>
+  <TotalOilStorage>Pétrole stocké raccordé : {0} L ({1})</TotalOilStorage>
+  <PipedOilPumpCapacity>Capacité raccordée : {0} L/jour</PipedOilPumpCapacity>
   
-  <DrillingProgress>Progression du forage: {0}</DrillingProgress>
+  <DrillingProgress>Progression du forage : {0}</DrillingProgress>
 
-  <CleanOilSpill>Déversement du pétrole propre</CleanOilSpill>
-  <CleanOilSpillDesc>Nettoyage des déversements de pétrole</CleanOilSpillDesc>
-  <DesignatorRemovePipeline>Déconstruire le pipeline</DesignatorRemovePipeline>
-  <DesignatorRemovePipelineDesc>Déconstruire l'oléoduc</DesignatorRemovePipelineDesc>
+  <CleanOilSpill>Nettoyer le pétrole</CleanOilSpill>
+  <CleanOilSpillDesc>Nettoie les nappes de pétrole et les traînées de napalm</CleanOilSpillDesc>
+  <DesignatorRemovePipeline>Déconstruire l'oléoduc</DesignatorRemovePipeline>
+  <DesignatorRemovePipelineDesc>Déconstruit des oléoducs</DesignatorRemovePipelineDesc>
 
-  <PlaceDirectlyOverWell>Trop près de la tête de puits existante, placez-le directement sur un puits inutilisé pour y accéder à nouveau</PlaceDirectlyOverWell>
+  <PlaceDirectlyOverWell>Trop près d'une tête de puits. Placez-le directement sur un puits inutilisé pour l'exploiter à nouveau</PlaceDirectlyOverWell>
 
-  <FuelPowerplantUsage>Utilisation de carburant: {0} L/Jour</FuelPowerplantUsage>
+  <FuelPowerplantUsage>Consommation de chemfuel : {0} L/jour</FuelPowerplantUsage>
 
-  <CuringFailed>Le traitement a échoué en raison d'une perte de puissance</CuringFailed>
+  <CuringFailed>Durcissement raté à cause d'une coupure de courant</CuringFailed>
 
-  <DrainStorageTank>Réservoir de vidange</DrainStorageTank>
-  <DrainStorageTankDesc>Vider le contenu de ce réservoir dans d'autres réservoirs disponibles</DrainStorageTankDesc>
+  <DrainStorageTank>Vidanger le réservoir</DrainStorageTank>
+  <DrainStorageTankDesc>Vide le contenu de ce réservoir dans les autres réservoirs disponibles</DrainStorageTankDesc>
 
   <RaiseRefinerPower>Augmenter la puissance</RaiseRefinerPower>
   <LowerRefinerPower>Réduire la puissance</LowerRefinerPower>
-  <LowerRefinerPowerDesc>Réduit la puissance utilisée par le raffineur pour réduire le rendement</LowerRefinerPowerDesc>
-  <RaiseRefinerPowerDesc>Augmente la puissance utilisée par le raffineur pour augmenter le rendement</RaiseRefinerPowerDesc>
+  <LowerRefinerPowerDesc>Réduit la puissance utilisée par la raffinerie, et donc sa production</LowerRefinerPowerDesc>
+  <RaiseRefinerPowerDesc>Augmente la puissance utilisée par la raffinerie, et donc sa production</RaiseRefinerPowerDesc>
 
-  <NoRefinerNeedsWork>Pas de raffineries connectées ni de craquelin prêts à l'emploi</NoRefinerNeedsWork>
+  <NoRefinerNeedsWork>Aucune raffinerie ni aucun craqueur raccordé n'est prêt à travailler</NoRefinerNeedsWork>
   
   <DisableColoursDesc>Cela supprimera les versions colorées des matériaux du jeu. Toutes les choses sauvegardées seront remplacées par la version standard lors du chargement de la sauvegarde.</DisableColoursDesc>
-  <DisableColours>Désactive les coleurs (Redémarage du jeu requis)</DisableColours>
+  <DisableColours>Désactiver les couleurs (redémarrage du jeu requis)</DisableColours>
   <DisableColoursTip>Cela supprimera les versions colorées des matériaux du jeu. Toutes les choses sauvegardées seront remplacées par la version standard lors du chargement de la sauvegarde.</DisableColoursTip>
 
-  <RequiresDeepScanner>Un scanner de travail pénétrant dans le sol est nécessaire pour voir les réservoirs de pétrole en profondeur</RequiresDeepScanner>
-  <RequiresResourceConsole>Une console de ressources est nécessaire pour voir les réservoirs de pétrole</RequiresResourceConsole>
+  <RequiresDeepScanner>Un scanner géologique en état de marche est nécessaire pour voir les gisements de pétrole profonds</RequiresDeepScanner>
+  <RequiresResourceConsole>Une console de ressources en état de marche est nécessaire pour voir les gisements de pétrole</RequiresResourceConsole>
 
-  <AllowedCraftingSkill>Compétence d'artisanat autorisée {0}</AllowedCraftingSkill>
-  <FuelStorageLimit>Limite de la production du Fuel {0}</FuelStorageLimit>
-  <OilStorageLimit>Limit de la production du pétrol {0}</OilStorageLimit>
+  <AllowedCraftingSkill>Niveau d'artisanat autorisé : {0}</AllowedCraftingSkill>
+  <FuelStorageLimit>Limite de production de chemfuel : {0}</FuelStorageLimit>
+  <OilStorageLimit>Limite de production de pétrole : {0}</OilStorageLimit>
 
-  <FuelStoragelimitTip>Les craquelins s’arrêtent une fois qu’ils ont atteint le maximum, puis retravaillent une fois tombés au-dessous du minimum.\n\nCocher pour activer</FuelStoragelimitTip>
+  <FuelStoragelimitTip>Les craqueurs s'arrêtent quand le maximum est atteint, puis reprennent une fois passés sous le minimum.\n\nCochez pour activer</FuelStoragelimitTip>
   
-  <OilStoragelimitTip>Les puits de pétrole s’arrêteront dès qu’ils atteindront le maximum puis s’allongeront une fois retombés au-dessous du minimum.\n\nCocher pour activer</OilStoragelimitTip>
+  <OilStoragelimitTip>Les puits de pétrole s'arrêtent quand le maximum est atteint, puis reprennent une fois passés sous le minimum.\n\nCochez pour activer</OilStoragelimitTip>
 
-  <FuelPumpLimit>Limite de la pompe à Fuel</FuelPumpLimit>
-  <FuelPumpLimitTip>Pomper du carburant jusqu’à atteindre ce montant, cocher pour activer</FuelPumpLimitTip>
+  <FuelPumpLimit>Limite des pompes à chemfuel</FuelPumpLimit>
+  <FuelPumpLimitTip>Pompe du chemfuel jusqu'à atteindre cette quantité. Cochez pour activer</FuelPumpLimitTip>
 
-  <ResourceConsoleAlert>Console de ressource</ResourceConsoleAlert>
-  <ResourceConsoleAlertDesc>Ouvrez l'onglet Factures de la console des ressources pour modifier les paramètres de production de pétrole et de carburant et ajouter des factures pour les raffineries.</ResourceConsoleAlertDesc>
+  <ResourceConsoleAlert>Console de ressources</ResourceConsoleAlert>
+  <ResourceConsoleAlertDesc>Ouvrez l'onglet Tâches de la console de ressources pour changer les réglages de production de pétrole et de chemfuel, et pour ajouter des tâches aux raffineries</ResourceConsoleAlertDesc>
 
-  <ConsoleSettings>Paramètre de la console</ConsoleSettings>
-  <GlobalSettings>Paramètre Globaux</GlobalSettings>
-  <CrackerNotWorking>Ne fonctionne pas</CrackerNotWorking> <!-- EN: Not working -->
-  <OilToFuelReadout>Pétrole:{0}/h Carburant:{1}/h</OilToFuelReadout> <!-- EN: Oil:{0}/h Fuel:{1}/h -->
+  <ConsoleSettings>Réglages de la console</ConsoleSettings>
+  <GlobalSettings>Réglages globaux</GlobalSettings>
+  <CrackerNotWorking>À l'arrêt</CrackerNotWorking> <!-- EN: Not working -->
+  <OilToFuelReadout>Pétrole : {0}/h Chemfuel : {1}/h</OilToFuelReadout> <!-- EN: Oil:{0}/h Fuel:{1}/h -->
   <ProductionPaused>Production en pause</ProductionPaused> <!-- EN: Production paused -->
-  <RefineryBuffer>Tampon: {0}</RefineryBuffer> <!-- EN: Buffer: {0} -->
+  <RefineryBuffer>Tampon : {0}</RefineryBuffer> <!-- EN: Buffer: {0} -->
   <KickOver>Renverser</KickOver> <!-- EN: Kick over -->
-  <KickOverDesc>Renverser le baril et répandre le pétrole sur le sol</KickOverDesc> <!-- EN: Kick the barrel over and spill the oil onto the ground -->
+  <KickOverDesc>Renverse le baril et répand le pétrole sur le sol</KickOverDesc> <!-- EN: Kick the barrel over and spill the oil onto the ground -->
   <ConsoleProducts>Produits</ConsoleProducts> <!-- EN: Products -->
   <WikiButton>Wiki</WikiButton>
   <DiscordButton>Discord</DiscordButton>
-  <RimefellerWiki>Wiki Rimefeller</RimefellerWiki> <!-- EN: Rimefeller Wiki -->
-  <DubsModsDiscord>Discord des mods Dubs</DubsModsDiscord> <!-- EN: Dubs Mods Discord -->
+  <RimefellerWiki>Wiki de Rimefeller</RimefellerWiki> <!-- EN: Rimefeller Wiki -->
+  <DubsModsDiscord>Discord de Dubs Mods</DubsModsDiscord> <!-- EN: Dubs Mods Discord -->
+  <GenerateFloorsDesc>Génère des styles de sol en synthylène à partir d'autres sols</GenerateFloorsDesc>
+  <GenerateFloors>Générer des sols</GenerateFloors>
 </LanguageData>
