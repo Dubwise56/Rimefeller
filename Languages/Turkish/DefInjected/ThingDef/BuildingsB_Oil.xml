@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Wellhead -->
+  <OilWellHead.label>Kuyu ağzı</OilWellHead.label>
+  <!-- EN: An abandoned oil well. If left unused, pressure will build up again over time. Place a new oil well directly over the wellhead to use it again. -->
+  <OilWellHead.description>Terk edilmiş bir petrol kuyusu. Eğer uzun süre kullanılmazsa, basınç tekrar birikebilir. Tekrar kullanılabilir hale getirmek için üzerine yeni bir petrol kuyusu inşa edin.</OilWellHead.description>
+
+  <!-- EN: Deep wellhead -->
+  <DeepOilWellHead.label>Derin kuyu ağzı</DeepOilWellHead.label>
+  <!-- EN: An abandoned oil well. If left unused, pressure will build up again over time. Place a new deep oil well directly over the wellhead to use it again. -->
+  <DeepOilWellHead.description>Terk edilmiş bir petrol kuyusu. Eğer uzun süre kullanılmazsa, basınç tekrar birikebilir. Tekrar kullanılabilir hale getirmek için üzerine yeni bir derin petrol kuyusu inşa edin.</DeepOilWellHead.description>
+
+  <!-- EN: Oil well -->
+  <OilWell.label>Petrol kuyusu</OilWell.label>
+  <!-- EN: Extracts oil from underground oil reservoirs. Requires a resource console to locate these underground oil reservoirs. -->
+  <OilWell.description>Yer altındaki petrol sahalarından petrol çıkarır. Yeni petrol sahaları bulmak için kaynak konsolu gerekir.</OilWell.description>
+  <!-- EN: Oil well (blueprint) -->
+  <OilWell_Blueprint.label>Petrol kuyusu (plan)</OilWell_Blueprint.label>
+  <!-- EN: Oil well (building) -->
+  <OilWell_Frame.label>Petrol kuyusu (inşa ediliyor)</OilWell_Frame.label>
+  <!-- EN: Extracts oil from underground oil reservoirs. Requires a resource console to locate these underground oil reservoirs. -->
+  <OilWell_Frame.description>Yer altındaki petrol sahalarından petrol çıkarır. Yeni petrol sahaları bulmak için kaynak konsolu gerekir.</OilWell_Frame.description>
+
+  <!-- EN: Deep oil well -->
+  <DeepOilWell.label>Derin petrol kuyusu</DeepOilWell.label>
+  <!-- EN: Extracts oil from deep underground oil reservoirs. These reservoirs are so deep they can only be found using a ground-penetrating scanner. -->
+  <DeepOilWell.description>Yerin çok altındaki petrol sahalarından petrol çıkarır. Bu rezervler o kadar derindedir ki, yalnızca yer altı tarayıcısı kullanılarak bulunabilir.</DeepOilWell.description>
+  <!-- EN: Deep oil well (blueprint) -->
+  <DeepOilWell_Blueprint.label>Derin petrol kuyusu (plan)</DeepOilWell_Blueprint.label>
+  <!-- EN: Deep oil well (building) -->
+  <DeepOilWell_Frame.label>Derin petrol kuyusu (inşa ediliyor)</DeepOilWell_Frame.label>
+  <!-- EN: Extracts oil from deep underground oil reservoirs. These reservoirs are so deep they can only be found using a ground-penetrating scanner. -->
+  <DeepOilWell_Frame.description>Yerin çok altındaki petrol sahalarından petrol çıkarır. Bu rezervler o kadar derindedir ki, yalnızca yer altı tarayıcısı kullanılarak bulunabilir.</DeepOilWell_Frame.description>
+
+  <!-- EN: Crude oil storage tank -->
+  <OilStorage.label>Ham petrol tankı</OilStorage.label>
+  <!-- EN: Stores crude oil extracted by oil wells. -->
+  <OilStorage.description>Petrol kuyuları tarafından çıkarılan ham petrolü depolar.</OilStorage.description>
+  <!-- EN: Crude oil storage tank (blueprint) -->
+  <OilStorage_Blueprint.label>Ham petrol tankı (plan)</OilStorage_Blueprint.label>
+  <!-- EN: Crude oil storage tank (building) -->
+  <OilStorage_Frame.label>Ham petrol tankı (inşa ediliyor)</OilStorage_Frame.label>
+  <!-- EN: Stores crude oil extracted by oil wells. -->
+  <OilStorage_Frame.description>Petrol kuyuları tarafından çıkarılan ham petrolü depolar.</OilStorage_Frame.description>
+
+  <!-- EN: Chemfuel storage tank -->
+  <FuelStorage.label>Kimyakıt depolama tankı</FuelStorage.label>
+  <!-- EN: Stores fuel produced by refineries. -->
+  <FuelStorage.description>Rafineriler tarafından üretilen yakıtı depolar.</FuelStorage.description>
+  <!-- EN: Chemfuel storage tank (blueprint) -->
+  <FuelStorage_Blueprint.label>Kimyakıt depolama tankı (plan)</FuelStorage_Blueprint.label>
+  <!-- EN: Chemfuel storage tank (building) -->
+  <FuelStorage_Frame.label>Kimyakıt depolama tankı (inşa ediliyor)</FuelStorage_Frame.label>
+  <!-- EN: Stores fuel produced by refineries. -->
+  <FuelStorage_Frame.description>Rafineriler tarafından üretilen yakıtı depolar.</FuelStorage_Frame.description>
+
+  <!-- EN: Resource console -->
+  <ResourceConsole.label>Kaynak konsolu</ResourceConsole.label>
+  <!-- EN: A manned computer console required to operate refineries. -->
+  <ResourceConsole.description>Rafinerileri kontrol etmek için bir kolonistin bilgisayar konsolunu kontrol etmesi gerekir.</ResourceConsole.description>
+  <!-- EN: Resource console (blueprint) -->
+  <ResourceConsole_Blueprint.label>Kaynak konsolu (plan)</ResourceConsole_Blueprint.label>
+  <!-- EN: Resource console (blueprint) -->
+  <ResourceConsole_Blueprint_Install.label>Kaynak konsolu (plan)</ResourceConsole_Blueprint_Install.label>
+  <!-- EN: Resource console (building) -->
+  <ResourceConsole_Frame.label>Kaynak konsolu (inşa ediliyor)</ResourceConsole_Frame.label>
+  <!-- EN: A manned computer console required to operate refineries. -->
+  <ResourceConsole_Frame.description>Rafinerileri kontrol etmek için bir kolonistin bilgisayar konsolunu kontrol etmesi gerekir.</ResourceConsole_Frame.description>
+
+  <!-- EN: Crude cracker -->
+  <CrudeCracker.label>Ham petrol ayrıştırıcı</CrudeCracker.label>
+  <!-- EN: Converts crude oil into chemfuel, which must be stored in fuel tanks. -->
+  <CrudeCracker.description>Ham petrolü, yakıt tankında depolanması gereken kimyakıtlara çevirir.</CrudeCracker.description>
+  <!-- EN: Crude cracker (blueprint) -->
+  <CrudeCracker_Blueprint.label>Ham petrol ayrıştırıcı (plan)</CrudeCracker_Blueprint.label>
+  <!-- EN: Crude cracker (building) -->
+  <CrudeCracker_Frame.label>Ham petrol ayrıştırıcı (inşa ediliyor)</CrudeCracker_Frame.label>
+  <!-- EN: Converts crude oil into chemfuel, which must be stored in fuel tanks. -->
+  <CrudeCracker_Frame.description>Ham petrolü, yakıt tankında depolanması gereken kimyakıtlara çevirir.</CrudeCracker_Frame.description>
+
+  <!-- EN: Chemfuel powerplant -->
+  <FuelPowerplant.label>Kimyakıt Elektrik Santrali</FuelPowerplant.label>
+  <!-- EN: Generates electricity by consuming chemfuel. The required fuel must be supplied from a fuel tank. -->
+  <FuelPowerplant.description>Kimyakıt kullanarak elektrik üretir. Kullanılacak kimyakıt bir yakıt tankıyla sağlanmalıdır.</FuelPowerplant.description>
+  <!-- EN: Chemfuel powerplant (blueprint) -->
+  <FuelPowerplant_Blueprint.label>Kimyakıt Elektrik Santrali (plan)</FuelPowerplant_Blueprint.label>
+  <!-- EN: Chemfuel powerplant (blueprint) -->
+  <FuelPowerplant_Blueprint_Install.label>Kimyakıt Elektrik Santrali (plan)</FuelPowerplant_Blueprint_Install.label>
+  <!-- EN: Chemfuel powerplant (building) -->
+  <FuelPowerplant_Frame.label>Kimyakıt Elektrik Santrali (inşa ediliyor)</FuelPowerplant_Frame.label>
+  <!-- EN: Generates electricity by consuming chemfuel. The required fuel must be supplied from a fuel tank. -->
+  <FuelPowerplant_Frame.description>Kimyakıt kullanarak elektrik üretir. Kullanılacak kimyakıt bir yakıt tankıyla sağlanmalıdır.</FuelPowerplant_Frame.description>
+
+  <!-- EN: Large chemfuel powerplant -->
+  <LargeFuelPowerplant.label>Büyük Kimyakıt Santrali</LargeFuelPowerplant.label>
+  <!-- EN: Generates electricity by consuming chemfuel. The required fuel must be supplied from a fuel tank. -->
+  <LargeFuelPowerplant.description>Kimyakıt kullanarak elektrik üretir. Kullanılacak kimyakıt bir yakıt tankıyla sağlanmalıdır.</LargeFuelPowerplant.description>
+  <!-- EN: Large chemfuel powerplant (blueprint) -->
+  <LargeFuelPowerplant_Blueprint.label>Büyük Kimyakıt Santrali (plan)</LargeFuelPowerplant_Blueprint.label>
+  <!-- EN: Large chemfuel powerplant (building) -->
+  <LargeFuelPowerplant_Frame.label>Büyük Kimyakıt Santrali (inşa ediliyor)</LargeFuelPowerplant_Frame.label>
+  <!-- EN: Generates electricity by consuming chemfuel. The required fuel must be supplied from a fuel tank. -->
+  <LargeFuelPowerplant_Frame.description>Kimyakıt kullanarak elektrik üretir. Kullanılacak kimyakıt bir yakıt tankıyla sağlanmalıdır.</LargeFuelPowerplant_Frame.description>
+
+</LanguageData>

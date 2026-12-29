@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Cleaning oil. -->
+  <CleanOil.reportString>Birikinti Temizleniyor.</CleanOil.reportString>
+  <!-- EN: Supervising drilling. -->
+  <SuperviseDrilling.reportString>Sondaj denetleniyor.</SuperviseDrilling.reportString>
+  <!-- EN: Emptying autoclave. -->
+  <EmptyAutoclave.reportString>otoklav boşaltılıyor.</EmptyAutoclave.reportString>
+  <!-- EN: Filling autoclave. -->
+  <FillAutoclave.reportString>otoklav dolduruluyor.</FillAutoclave.reportString>
+  <!-- EN: Operating TargetA. -->
+  <OperateResourceConsole.reportString>TargetA yönetiyor.</OperateResourceConsole.reportString>
+
+</LanguageData>

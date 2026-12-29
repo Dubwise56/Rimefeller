@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Should not show up by default; an xpath patch will enable this only if Combat Extended is running -->
+
+  <!-- EN: FSX Refinery -->
+  <CombatExtendedFsxRefiner.label>FSX rafinerisi</CombatExtendedFsxRefiner.label>
+  <!-- EN: Converts chemfuel into FSX. FSX is a highly explosive chemical used in a variety of industrial and military applications. -->
+  <CombatExtendedFsxRefiner.description>Kimyakıtı FSX'e dönüştürür. FSX, askeri ve endüstriyel alanlarda kullanılan çok güçlü bir patlayıcı kimyasaldır.</CombatExtendedFsxRefiner.description>
+  <!-- EN: FSX Refinery (blueprint) -->
+  <CombatExtendedFsxRefiner_Blueprint.label>FSX rafinerisi (plan)</CombatExtendedFsxRefiner_Blueprint.label>
+  <!-- EN: FSX Refinery (blueprint) -->
+  <CombatExtendedFsxRefiner_Blueprint_Install.label>FSX rafinerisi (plan)</CombatExtendedFsxRefiner_Blueprint_Install.label>
+  <!-- EN: FSX Refinery (building) -->
+  <CombatExtendedFsxRefiner_Frame.label>FSX rafinerisi (inşa ediliyor)</CombatExtendedFsxRefiner_Frame.label>
+  <!-- EN: Converts chemfuel into FSX. FSX is a highly explosive chemical used in a variety of industrial and military applications. -->
+  <CombatExtendedFsxRefiner_Frame.description>Kimyakıtı FSX'e dönüştürür. FSX, askeri ve endüstriyel alanlarda kullanılan çok güçlü bir patlayıcı kimyasaldır.</CombatExtendedFsxRefiner_Frame.description>
+
+</LanguageData>

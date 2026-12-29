@@ -1,0 +1,237 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Synthylene tile (diagonal) -->
+  <Lino_TilesDiagonal.label>Sintilen zemin (Çapraz)</Lino_TilesDiagonal.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_TilesDiagonal.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_TilesDiagonal.description>
+
+  <!-- EN: Synthylene tile (diamond) -->
+  <Lino_TilesDiamond.label>Sintilen zemin (Karo)</Lino_TilesDiamond.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_TilesDiamond.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_TilesDiamond.description>
+
+  <!-- EN: Synthylene tile (tactile) -->
+  <Lino_TactileTile.label>Sintilen zemin (Kabarık)</Lino_TactileTile.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_TactileTile.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_TactileTile.description>
+
+  <!-- EN: Synthylene tile (sterile) -->
+  <Lino_SterileTile.label>Sintilen zemin (Steril)</Lino_SterileTile.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_SterileTile.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_SterileTile.description>
+
+  <!-- EN: Synthylene (red) -->
+  <Lino_Red.label>Sintilen (Kırmızı)</Lino_Red.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_Red.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_Red.description>
+
+  <!-- EN: Synthylene (green) -->
+  <Lino_Green.label>Sintilen (Yeşil)</Lino_Green.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_Green.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_Green.description>
+
+  <!-- EN: Synthylene (blue) -->
+  <Lino_Blue.label>Sintilen (Mavi)</Lino_Blue.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_Blue.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_Blue.description>
+
+  <!-- EN: Synthylene (white) -->
+  <Lino_White.label>Sintilen (Beyaz)</Lino_White.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_White.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_White.description>
+
+  <!-- EN: Synthylene (dark) -->
+  <Lino_Dark.label>Sintilen (Gri)</Lino_Dark.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_Dark.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_Dark.description>
+
+  <!-- EN: Synthylene (gold) -->
+  <Lino_Gold.label>Sintilen (Altın)</Lino_Gold.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_Gold.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_Gold.description>
+
+  <!-- EN: Synthylene tile (red) -->
+  <LinoTile_Red.label>Sintilen zemin (Kırmızı)</Lino_TileRed.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <LinoTile_Red.description>Sintilenden yapılmış bir zemin kaplaması.</LinoTile_Red.description>
+
+  <!-- EN: Synthylene tile (green) -->
+  <LinoTile_Green.label>Sintilen zemin (Yeşil)</LinoTile_Green.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <LinoTile_Green.description>Sintilenden yapılmış bir zemin kaplaması.</LinoTile_Green.description>
+
+  <!-- EN: Synthylene tile (blue) -->
+  <LinoTile_Blue.label>Sintilen zemin (Mavi)</LinoTile_Blue.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <LinoTile_Blue.description>Sintilenden yapılmış bir zemin kaplaması.</LinoTile_Blue.description>
+
+  <!-- EN: Synthylene tile (white) -->
+  <LinoTile_White.label>Sintilen zemin (Beyaz)</LinoTile_White.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <LinoTile_White.description>Sintilenden yapılmış bir zemin kaplaması.</LinoTile_White.description>
+
+  <!-- EN: Synthylene tile (dark) -->
+  <LinoTile_Dark.label>Sintilen zemin (Gri)</LinoTile_Dark.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <LinoTile_Dark.description>Sintilenden yapılmış bir zemin kaplaması.</LinoTile_Dark.description>
+
+  <!-- EN: Synthylene tile (gold) -->
+  <LinoTile_Gold.label>Sintilen zemin (Altın)</LinoTile_Gold.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <LinoTile_Gold.description>Sintilenden yapılmış bir zemin kaplaması.</LinoTile_Gold.description>
+
+  <!-- EN: Synthylene (wood plank) -->
+  <Lino_WoodPlankFloor.label>Sintilen (Ahşap kaplama)</Lino_WoodPlankFloor.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_WoodPlankFloor.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_WoodPlankFloor.description>
+
+  <!-- EN: Synthylene (parquet herringbone) -->
+  <Lino_Wood_ParquetHerring.label>Sintilen (Balıksırtı parke)</Lino_Wood_ParquetHerring.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_Wood_ParquetHerring.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_Wood_ParquetHerring.description>
+
+  <!-- EN: Synthylene (parquet versailles) -->
+  <Lino_Wood_ParquetVersailles.label>Sintilen (Versay parke)</Lino_Wood_ParquetVersailles.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_Wood_ParquetVersailles.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_Wood_ParquetVersailles.description>
+
+  <!--<Wood_ParquetHerring.label>Parquet Herringbone</Wood_ParquetHerring.label>
+  <Wood_ParquetVersailles.label>Parquet Versailles</Wood_ParquetVersailles.label> -->
+
+  <!-- EN: Synthylene (red mosaic) -->
+  <Lino_MosaicRed.label>Sintilen (Kırmızı mozaik)</Lino_MosaicRed.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_MosaicRed.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_MosaicRed.description>
+
+  <!-- EN: Synthylene (green mosaic) -->
+  <Lino_MosaicGreen.label>Sintilen (Yeşil mozaik)</Lino_MosaicGreen.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_MosaicGreen.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_MosaicGreen.description>
+
+  <!-- EN: Synthylene (blue mosaic) -->
+  <Lino_MosaicBlue.label>Sintilen (Mavi mozaik)</Lino_MosaicBlue.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_MosaicBlue.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_MosaicBlue.description>
+
+  <!-- EN: Synthylene (cream mosaic) -->
+  <Lino_MosaicCream.label>Sintilen (Krem mozaik)</Lino_MosaicCream.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_MosaicCream.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_MosaicCream.description>
+
+  <!-- EN: Synthylene (dark mosaic) -->
+  <Lino_MosaicDark.label>Sintilen (Gri mozaik)</Lino_MosaicDark.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_MosaicDark.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_MosaicDark.description>
+
+  <!-- EN: Synthylene (gold mosaic) -->
+  <Lino_MosaicGold.label>Sintilen (Altın mozaik)</Lino_MosaicGold.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_MosaicGold.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_MosaicGold.description>
+
+  <!-- EN: Synthylene (sandstone pavement) -->
+  <Lino_PavementSandstone.label>Sintilen (Kumtaşı kaldırım)</Lino_PavementSandstone.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_PavementSandstone.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_PavementSandstone.description>
+
+  <!-- EN: Synthylene (granite pavement) -->
+  <Lino_PavementGranite.label>Sintilen (Granit kaldırım)</Lino_PavementGranite.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_PavementGranite.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_PavementGranite.description>
+
+  <!-- EN: Synthylene (limestone pavement) -->
+  <Lino_PavementLimestone.label>Sintilen (Kireçtaşı kaldırım)</Lino_PavementLimestone.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_PavementLimestone.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_PavementLimestone.description>
+
+  <!-- EN: Synthylene (slate pavement) -->
+  <Lino_PavementSlate.label>Sintilen (Arduvaz kaldırım)</Lino_PavementSlate.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_PavementSlate.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_PavementSlate.description>
+
+  <!-- EN: Synthylene (marble pavement) -->
+  <Lino_PavementMarble.label>Sintilen (Mermer kaldırım)</Lino_PavementMarble.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_PavementMarble.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_PavementMarble.description>
+
+  <!-- EN: Synthylene (gold pavement) -->
+  <Lino_PavementGold.label>Sintilen (Altın kaldırım)</Lino_PavementGold.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_PavementGold.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_PavementGold.description>
+
+  <!-- EN: Synthylene (sandstone herringbone) -->
+  <Lino_HerringboneSandstone.label>Sintilen (Kumtaşı balıksırtı)</Lino_HerringboneSandstone.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_HerringboneSandstone.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_HerringboneSandstone.description>
+
+  <!-- EN: Synthylene (granite herringbone) -->
+  <Lino_HerringboneGranite.label>Sintilen (Granit balıksırtı)</Lino_HerringboneGranite.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_HerringboneGranite.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_HerringboneGranite.description>
+
+  <!-- EN: Synthylene (limestone herringbone) -->
+  <Lino_HerringboneLimestone.label>Sintilen (Kireçtaşı balıksırtı)</Lino_HerringboneLimestone.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_HerringboneLimestone.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_HerringboneLimestone.description>
+
+  <!-- EN: Synthylene (slate herringbone) -->
+  <Lino_HerringboneSlate.label>Sintilen (Arduvaz balıksırtı)</Lino_HerringboneSlate.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_HerringboneSlate.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_HerringboneSlate.description>
+
+  <!-- EN: Synthylene (marble herringbone) -->
+  <Lino_HerringboneMarble.label>Sintilen (Mermer balıksırtı)</Lino_HerringboneMarble.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_HerringboneMarble.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_HerringboneMarble.description>
+
+  <!-- EN: Synthylene (sandstone tile) -->
+  <Lino_TileSandstone.label>Sintilen (Kumtaşı karo)</Lino_TileSandstone.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_TileSandstone.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_TileSandstone.description>
+
+  <!-- EN: Synthylene (granite tile) -->
+  <Lino_TileGranite.label>Sintilen (Granit karo)</Lino_TileGranite.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_TileGranite.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_TileGranite.description>
+
+  <!-- EN: Synthylene (limestone tile) -->
+  <Lino_TileLimestone.label>Sintilen (Kireçtaşı karo)</Lino_TileLimestone.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_TileLimestone.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_TileLimestone.description>
+
+  <!-- EN: Synthylene (slate tile) -->
+  <Lino_TileSlate.label>Sintilen (Arduvaz karo)</Lino_TileSlate.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_TileSlate.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_TileSlate.description>
+
+  <!-- EN: Synthylene (marble tile) -->
+  <Lino_TileMarble.label>Sintilen (Mermer karo)</Lino_TileMarble.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_TileMarble.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_TileMarble.description>
+
+  <!-- EN: Synthylene (sandstone flagstone) -->
+  <Lino_FlagstoneSandstone.label>Sintilen (Kumtaşı döşeme)</Lino_FlagstoneSandstone.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_FlagstoneSandstone.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_FlagstoneSandstone.description>
+
+  <!-- EN: Synthylene (granite flagstone) -->
+  <Lino_FlagstoneGranite.label>Sintilen (Granit döşeme)</Lino_FlagstoneGranite.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_FlagstoneGranite.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_FlagstoneGranite.description>
+
+  <!-- EN: Synthylene (limestone flagstone) -->
+  <Lino_FlagstoneLimestone.label>Sintilen (Kireçtaşı döşeme)</Lino_FlagstoneLimestone.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_FlagstoneLimestone.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_FlagstoneLimestone.description>
+
+  <!-- EN: Synthylene (slate flagstone) -->
+  <Lino_FlagstoneSlate.label>Sintilen (Arduvaz döşeme)</Lino_FlagstoneSlate.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_FlagstoneSlate.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_FlagstoneSlate.description>
+
+  <!-- EN: Synthylene (marble flagstone) -->
+  <Lino_FlagstoneMarble.label>Sintilen (Mermer döşeme)</Lino_FlagstoneMarble.label>
+  <!-- EN: A floor covering made of synthylene. -->
+  <Lino_FlagstoneMarble.description>Sintilenden yapılmış bir zemin kaplaması.</Lino_FlagstoneMarble.description>
+
+</LanguageData>

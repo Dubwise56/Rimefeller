@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Oil spill -->
+  <OilSpill.label>Petrol birikintisi</OilSpill.label>
+  <!-- EN: A leak in a pipeline has caused oil to spill out. -->
+  <OilSpill.description>Boru hattındaki bir sızıntı petrolün bir kısmının dökülmesine sebep oldu.</OilSpill.description>
+  <!-- EN: A section of pipeline has ruptured and oil has spilled out. The oil can be removed with the "Clean Oil" command. -->
+  <OilSpill.letterText>Boru hattının bir kısmı çatladı ve petrolün bir kısmı döküldü.</OilSpill.letterText>
+  <!-- EN: Oil spill -->
+  <OilSpill.letterLabel>Petrol birikintisi</OilSpill.letterLabel>
+
+  <!-- EN: Earthquake -->
+  <DrillQuake.label>Deprem</DrillQuake.label>
+  <!-- EN: An earthquake caused by oil drilling. -->
+  <DrillQuake.description>Petrol sondajı bir depreme sebep oldu.</DrillQuake.description>
+  <!-- EN: Excessive oil drilling has caused ground instability. -->
+  <DrillQuake.letterText>Bölgedeki aşırı petrol sondajı, zeminde dengesizliğe sebep oldu.</DrillQuake.letterText>
+  <!-- EN: Earthquake -->
+  <DrillQuake.letterLabel>Deprem</DrillQuake.letterLabel>
+
+</LanguageData>

@@ -1,0 +1,95 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Pipe Visibility -->
+  <OilPipeVisibility.label>Boru görünürlüğü</OilPipeVisibility.label>
+  <!-- EN: Hidden -->
+  <OilPipeVisibility.options.0.label>Gizli</OilPipeVisibility.options.0.label>
+  <!-- EN: Hidden (Underground) -->
+  <OilPipeVisibility.options.1.label>Gizli (Yer altında)</OilPipeVisibility.options.1.label>
+  <!-- EN: Always Visible -->
+  <OilPipeVisibility.options.2.label>Her zaman görünür</OilPipeVisibility.options.2.label>
+  <!-- EN: Always Visible on Floor -->
+  <OilPipeVisibility.options.3.label>Zeminde her zaman görünür</OilPipeVisibility.options.3.label>
+
+  <!-- EN: Crude to Fuel Ratio -->
+  <CrudeToFuelRatio.label>Ham petrolden yakıta dönüşüm oranı</CrudeToFuelRatio.label>
+  <!-- EN: Hile -->
+  <CrudeToFuelRatio.options.0.label>Hile</CrudeToFuelRatio.options.0.label>
+  <!-- EN: 0.5:1 -->
+  <CrudeToFuelRatio.options.1.label>0.5:1</CrudeToFuelRatio.options.1.label>
+  <!-- EN: 1:1 -->
+  <CrudeToFuelRatio.options.2.label>1:1</CrudeToFuelRatio.options.2.label>
+  <!-- EN: 1.5:1 -->
+  <CrudeToFuelRatio.options.3.label>1.5:1</CrudeToFuelRatio.options.3.label>
+  <!-- EN: 2:1 -->
+  <CrudeToFuelRatio.options.4.label>2:1</CrudeToFuelRatio.options.4.label>
+  <!-- EN: 2.5:1 -->
+  <CrudeToFuelRatio.options.5.label>2.5:1</CrudeToFuelRatio.options.5.label>
+  <!-- EN: 3:1 -->
+  <CrudeToFuelRatio.options.6.label>3:1</CrudeToFuelRatio.options.6.label>
+  <!-- EN: 4:1 -->
+  <CrudeToFuelRatio.options.7.label>4:1</CrudeToFuelRatio.options.7.label>
+  <!-- EN: 5:1 -->
+  <CrudeToFuelRatio.options.8.label>5:1</CrudeToFuelRatio.options.8.label>
+
+  <!-- EN: Oil Well Capacity -->
+  <OilPumpCapacity.label>Petrol kuyusu kapasitesi</OilPumpCapacity.label>
+  <!-- EN: Hile -->
+  <OilPumpCapacity.options.0.label>Hile</OilPumpCapacity.options.0.label>
+  <!-- EN: 250% -->
+  <OilPumpCapacity.options.1.label>250%</OilPumpCapacity.options.1.label>
+  <!-- EN: 200% -->
+  <OilPumpCapacity.options.2.label>200%</OilPumpCapacity.options.2.label>
+  <!-- EN: 150% -->
+  <OilPumpCapacity.options.3.label>150%</OilPumpCapacity.options.3.label>
+  <!-- EN: 100% -->
+  <OilPumpCapacity.options.4.label>100%</OilPumpCapacity.options.4.label>
+  <!-- EN: 75% -->
+  <OilPumpCapacity.options.5.label>75%</OilPumpCapacity.options.5.label>
+  <!-- EN: 50% -->
+  <OilPumpCapacity.options.6.label>50%</OilPumpCapacity.options.6.label>
+  <!-- EN: 25% -->
+  <OilPumpCapacity.options.7.label>25%</OilPumpCapacity.options.7.label>
+  <!-- EN: 10% -->
+  <OilPumpCapacity.options.8.label>10%</OilPumpCapacity.options.8.label>
+
+  <!-- EN: Oil Well Regeneration Rate -->
+  <OilRegenRate.label>Petrol kuyusu yeniden dolma hızı</OilRegenRate.label>
+  <!-- EN: Hile -->
+  <OilRegenRate.options.0.label>Hile</OilRegenRate.options.0.label>
+  <!-- EN: 250% -->
+  <OilRegenRate.options.1.label>250%</OilRegenRate.options.1.label>
+  <!-- EN: 200% -->
+  <OilRegenRate.options.2.label>200%</OilRegenRate.options.2.label>
+  <!-- EN: 150% -->
+  <OilRegenRate.options.3.label>150%</OilRegenRate.options.3.label>
+  <!-- EN: 100% -->
+  <OilRegenRate.options.4.label>100%</OilRegenRate.options.4.label>
+  <!-- EN: 75% -->
+  <OilRegenRate.options.5.label>75%</OilRegenRate.options.5.label>
+  <!-- EN: 50% -->
+  <OilRegenRate.options.6.label>50%</OilRegenRate.options.6.label>
+  <!-- EN: 25% -->
+  <OilRegenRate.options.7.label>25%</OilRegenRate.options.7.label>
+  <!-- EN: 0% -->
+  <OilRegenRate.options.8.label>0%</OilRegenRate.options.8.label>
+
+  <!-- EN: Oil Grid Capacity -->
+  <OilGridCapacity.label>Hattaki toplam petrol kapasitesi</OilGridCapacity.label>
+  <!-- EN: Hile -->
+  <OilGridCapacity.options.0.label>Hile</OilGridCapacity.options.0.label>
+  <!-- EN: Very Easy -->
+  <OilGridCapacity.options.1.label>Çok kolay</OilGridCapacity.options.1.label>
+  <!-- EN: Easy -->
+  <OilGridCapacity.options.2.label>Kolay</OilGridCapacity.options.2.label>
+  <!-- EN: Normal -->
+  <OilGridCapacity.options.3.label>Normal</OilGridCapacity.options.3.label>
+  <!-- EN: Challenging -->
+  <OilGridCapacity.options.4.label>Zorlayıcı</OilGridCapacity.options.4.label>
+  <!-- EN: Unfair -->
+  <OilGridCapacity.options.5.label>Çok zor</OilGridCapacity.options.5.label>
+  <!-- EN: Extremely Unfair -->
+  <OilGridCapacity.options.6.label>İmkansız</OilGridCapacity.options.6.label>
+
+</LanguageData>

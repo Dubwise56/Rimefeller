@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Pipes -->
+
+  <!-- EN: Oil slick -->
+  <Filth_OilSlick.label>Petrol Birikintisi</Filth_OilSlick.label>
+  <!-- EN: A puddle of flammable oil. -->
+  <Filth_OilSlick.description>Bir yanıcı petrol birikintisi.</Filth_OilSlick.description>
+  <!-- EN: Ignite -->
+  <Filth_OilSlick.comps.CompUsable.useLabel>Ateşe ver</Filth_OilSlick.comps.CompUsable.useLabel>
+
+  <!-- EN: Napalm trail -->
+  <Filth_NapalmTrail.label>Napalm Birikintisi</Filth_NapalmTrail.label>
+  <!-- EN: A trail of napalm. -->
+  <Filth_NapalmTrail.description>Napalm birikintisi.</Filth_NapalmTrail.description>
+  <!-- EN: Ignite -->
+  <Filth_NapalmTrail.comps.CompUsable.useLabel>ateşe ver</Filth_NapalmTrail.comps.CompUsable.useLabel>
+  <!-- EN: Napalm trail (blueprint) -->
+  <Filth_NapalmTrail_Blueprint.label>Napalm birikintisi (plan)</Filth_NapalmTrail_Blueprint.label>
+  <!-- EN: Napalm trail (building) -->
+  <Filth_NapalmTrail_Frame.label>Napalm birikintisi (inşa ediliyor)</Filth_NapalmTrail_Frame.label>
+  <!-- EN: A trail of napalm. -->
+  <Filth_NapalmTrail_Frame.description>Napalm birikintisi.</Filth_NapalmTrail_Frame.description> 
+
+  <!-- EN: Napalm bomb -->
+  <NapalmBomb.label>Napalm bombası</NapalmBomb.label>
+  <!-- EN: A napalm bomb. -->
+  <NapalmBomb.description>Bir napalm bombası.</NapalmBomb.description>
+  <!-- EN: Ignite -->
+  <NapalmBomb.comps.CompUsable.useLabel>Ateşe ver</NapalmBomb.comps.CompUsable.useLabel>
+  <!-- EN: Napalm bomb (blueprint) -->
+  <NapalmBomb_Blueprint.label>Napalm bombası (plan)</NapalmBomb_Blueprint.label>
+  <!-- EN: Napalm bomb (blueprint) -->
+  <NapalmBomb_Blueprint_Install.label>Napalm bombası (plan)</NapalmBomb_Blueprint_Install.label>
+  <!-- EN: Napalm bomb (building) -->
+  <NapalmBomb_Frame.label>Napalm bombası (İnşa ediliyor)</NapalmBomb_Frame.label>
+  <!-- EN: A napalm bomb. -->
+  <NapalmBomb_Frame.description>Bir Napalm bombası.</NapalmBomb_Frame.description>
+
+  <!-- EN: Spark grid -->
+  <SparkGrid.label>Ateşleme Izgarası</SparkGrid.label>
+  <!-- EN: Ignites flammable objects such as napalm when switched on. Can be used to remotely ignite a napalm trail. -->
+  <SparkGrid.description>Etkinleştirildiğinde, napalm gibi yanıcı objeleri ateşe verir. Napalm birikintilerini uzaktan ateşe vermek için kullanılabilir.</SparkGrid.description>
+  <!-- EN: Spark grid (blueprint) -->
+  <SparkGrid_Blueprint.label>Ateşleme Izgarası (plan)</SparkGrid_Blueprint.label>
+  <!-- EN: Spark grid (building) -->
+  <SparkGrid_Frame.label>Ateşleme Izgarası (İnşa ediliyor)</SparkGrid_Frame.label>
+  <!-- EN: Ignites flammable objects such as napalm when switched on. Can be used to remotely ignite a napalm trail. -->
+  <SparkGrid_Frame.description>Etkinleştirildiğinde, napalm gibi yanıcı objeleri ateşe verir. Napalm birikintilerini uzaktan ateşe vermek için kullanılabilir.</SparkGrid_Frame.description>
+
+  <!-- EN: Oil pipeline -->
+  <OilPipeline.label>Petrol Borusu</OilPipeline.label>
+  <!-- EN: A pipeline for transporting oil or fuel. -->
+  <OilPipeline.description>Petrol veya yakıt taşımada kullanılan bir boru hattı.</OilPipeline.description>
+  <!-- EN: Oil pipeline (blueprint) -->
+  <OilPipeline_Blueprint.label>Petrol Borusu (plan)</OilPipeline_Blueprint.label>
+  <!-- EN: Oil pipeline (building) -->
+  <OilPipeline_Frame.label>Petrol Borusu (İnşa ediliyor)</OilPipeline_Frame.label>
+  <!-- EN: A pipeline for transporting oil or fuel. -->
+  <OilPipeline_Frame.description>Petrol veya yakıt taşımada kullanılan bir boru hattı.</OilPipeline_Frame.description>
+
+
+  <OilPipelineHidden.label>Petrol Borusu (gizli)</OilPipelineHidden.label>
+  <!-- EN: A pipeline for transporting oil or fuel. -->
+  <OilPipelineHidden.description>Petrol veya yakıt taşımada kullanılan gizli bir boru hattı.</OilPipelineHidden.description>
+  <!-- EN: Oil pipeline (blueprint) -->
+  <OilPipelineHidden_Blueprint.label>Petrol Borusu (gizli) (plan)</OilPipelineHidden_Blueprint.label>
+  <!-- EN: Oil pipeline (building) -->
+  <OilPipelineHidden_Frame.label>Petrol Borusu (gizli) (İnşa ediliyor)</OilPipelineHidden_Frame.label>
+  <!-- EN: A pipeline for transporting oil or fuel. -->
+  <OilPipelineHidden_Frame.description>Petrol veya yakıt taşımada kullanılan gizli bir boru hattı.</OilPipelineHidden_Frame.description>
+
+
+  <!-- EN: Pipeline valve -->
+  <pipelineValve.label>Boru hattı valfi</pipelineValve.label>
+  <!-- EN: A valve for opening or closing a pipeline. -->
+  <pipelineValve.description>Bir boru hattını kapatıp açmak için kullanılan bir valf.</pipelineValve.description>
+  <!-- EN: Pipeline valve (blueprint) -->
+  <pipelineValve_Blueprint.label>Boru hattı valfi (plan)</pipelineValve_Blueprint.label>
+  <!-- EN: Pipeline valve (blueprint) -->
+  <pipelineValve_Blueprint_Install.label>boru hattı valfi (plan)</pipelineValve_Blueprint_Install.label>
+  <!-- EN: Pipeline valve (building) -->
+  <pipelineValve_Frame.label>Boru hattı valfi (İnşa ediliyor)</pipelineValve_Frame.label>
+  <!-- EN: A valve for opening or closing a pipeline. -->
+  <pipelineValve_Frame.description>Bir boru hattını kapatıp açmak için kullanılan bir valf.</pipelineValve_Frame.description> 
+
+</LanguageData>
