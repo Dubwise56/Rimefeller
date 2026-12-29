@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<GenerateFloors>Zemin Oluştur</GenerateFloors>
+	<GenerateFloorsDesc>Diğer zemin kaplamalarından sintilen zemin oluşturun</GenerateFloorsDesc>
+	<CommandDesignateOpenCloseValveLabelRimefeller>Valfi aç/kapat</CommandDesignateOpenCloseValveLabelRimefeller>
+	<CommandDesignateOpenCloseValveDescRimefeller>Valfi aç veya kapat</CommandDesignateOpenCloseValveDescRimefeller>
+	<ValveClosedRimefeller>Valf kapalı</ValveClosedRimefeller>
+	<OilToFuelReadout>Petrol:{0}/sa Yakıt:{1}/sa</OilToFuelReadout>
+	<CrackerNotWorking>Aktif değil</CrackerNotWorking>
+	<NoUncuredPlasteel>Kürlenmemiş çelastik eksik</NoUncuredPlasteel>
+	<NoUncuredSynthamide>Kürlenmemiş sintamit eksik</NoUncuredSynthamide>
+	<CantModeAutoclave>Kürleme sırasında mod değiştirilemez</CantModeAutoclave>
+	<CuringTime>Kürleme süresi: {0}</CuringTime>
+	<ProductionPaused>Üretim durduruldu</ProductionPaused>
+	<CurePlasteel>Çelastik kürle</CurePlasteel>
+	<CureComposite>Kompozit kürle</CureComposite>
+	<CommandCompositeModeDesc>Bu otoklav için çelastik veya kompozit kürleme arasında seçim yap</CommandCompositeModeDesc>
+
+	<FuelStorage>Yakıt Deposu: {0} / {1}L</FuelStorage>
+	<TotalFuelStorage>Hat Yakıt Deposu: {0}L</TotalFuelStorage>
+
+	<DrillingPhase>Petrol kuyusu kazılıyor</DrillingPhase>
+	<DrillingPhaseDesc>Sondaj kulesi inşa edildi, ama kuyunun hala sondajlanması gerekiyor.\n\nKazma operasyonu bitene kadar, madencilik yeteneğine sahip bir kolonistin işlemi denetlemesi gerekiyor.\n\nİşlemi hızlandırmak için aynı anda en fazla 3 kolonist işlemi denetleyebilir.\n\nİlerleme: {0}</DrillingPhaseDesc>
+
+	<OilStorage>Petrol Deposu: {0} / {1}L</OilStorage>
+	<WellPressure>Kuyu basıncı: x{0}</WellPressure>
+	<OilWellCapacity>Kuyu kapasitesi: {0} L/gün</OilWellCapacity>
+	<TotalOilStorage>Hat Petrol Deposu: {0} L ({1})</TotalOilStorage>
+	<PipedOilPumpCapacity>Hat pompa kapasitesi: {0} L/gün</PipedOilPumpCapacity>
+
+	<DrillingProgress>Sondaj ilerlemesi: {0}</DrillingProgress>
+
+	<CleanOilSpill>Birikintiyi temizle</CleanOilSpill>
+	<CleanOilSpillDesc>Yere dökülen petrol veya napalm birikintisini temizle</CleanOilSpillDesc>
+	<DesignatorRemovePipeline>Boru hattını sök</DesignatorRemovePipeline>
+	<DesignatorRemovePipelineDesc>Petrol boru hattını sök</DesignatorRemovePipelineDesc>
+	<PlaceDirectlyOverWell>Mevcut kuyu ağzına çok yakın. Tekrar erişmek için doğrudan kullanılmayan bir kuyunun üzerine yerleştir.</PlaceDirectlyOverWell>
+	<FuelPowerplantUsage>Yakıt kullanımı: {0} L/gün</FuelPowerplantUsage>
+	<CuringFailed>Elektrik kesintisi sebebiyle kürleme başarısız oldu</CuringFailed>
+	<DrainStorageTank>Tankı Boşalt</DrainStorageTank>
+	<DrainStorageTankDesc>Tankın içeriğini başka müsait tanklara aktar.</DrainStorageTankDesc>
+	<RaiseRefinerPower>Gücü Artır</RaiseRefinerPower>
+	<LowerRefinerPower>Gücü Azalt</LowerRefinerPower>
+	<LowerRefinerPowerDesc>Üretimi azaltmak için rafineri tarafından tüketilen gücü azalt.</LowerRefinerPowerDesc>
+	<RaiseRefinerPowerDesc>Üretimi artırmak için rafineri tarafından tüketilen gücü artır.</RaiseRefinerPowerDesc>
+
+	<NoRefinerNeedsWork>Bağlanmış, çalışmaya hazır ayrıştırıcı veya rafineri yok</NoRefinerNeedsWork>
+	<RequiresDeepScanner>Derin petrol sahalarını görebilmek için çalışan bir yeraltı tarayıcısı gerekiyor</RequiresDeepScanner>
+	<RequiresResourceConsole>Petrol sahalarını görebilmek için çalışan bir kaynak konsolu gerekiyor</RequiresResourceConsole>
+	<AllowedCraftingSkill>İzin verilen zanaat becerisi {0}</AllowedCraftingSkill>
+	<FuelStorageLimit>Yakıt Üretim Sınırı {0}</FuelStorageLimit>
+	<OilStorageLimit>Petrol Üretim Sınırı {0}</OilStorageLimit>
+	<FuelStoragelimitTip>Ayrıştırıcılar maksimum sınıra ulaşınca durur, minimumun altına indiğinde ise tekrar çalışmaya başlar.\n\nEtkinleştirmek için işaretle</FuelStoragelimitTip>
+
+	<OilStoragelimitTip>Petrol kuyuları maksimum sınıra ulaşınca durur, minimumun altına indiğinde ise tekrar çalışmaya başlar.\n\nEtkinleştirmek için işaretle</OilStoragelimitTip>
+
+	<FuelPumpLimit>Yakıt pompalama sınırı</FuelPumpLimit>
+	<FuelPumpLimitTip>Bu sınıra ulaşılana kadar yakıt pompalanacak\n\nEtkinleştirmek için işaretle</FuelPumpLimitTip>
+
+	<ResourceConsoleAlert>Kaynak Konsolu</ResourceConsoleAlert>
+	<ResourceConsoleAlertDesc>Petrol ve yakıt üretimi ayarlarını değiştirmek ve rafinerilere iş emri eklemek için kaynak konsolundaki işler sekmesini aç</ResourceConsoleAlertDesc>
+	<ConsoleSettings>Konsol Ayarları</ConsoleSettings>
+	<GlobalSettings>Genel Ayarlar</GlobalSettings>
+	<PickSynthyleneColour>Sintilen rengini seç</PickSynthyleneColour>
+	<PickSynthyleneColourDesc>Bu rafinerinin üreteceği sintilen rengini seç.</PickSynthyleneColourDesc>
+	<RefineryBuffer>Ara depo: {0}</RefineryBuffer>
+	<KickOver>Tekmele</KickOver>
+	<KickOverDesc>Varili tekmele ve içindeki petrolü yerlere dök.</KickOverDesc>
+	<ConsoleProducts>Ürünler</ConsoleProducts>
+	<WikiButton>Wiki</WikiButton>
+	<DiscordButton>Discord</DiscordButton>
+	<RimefellerWiki>Rimefeller Wiki</RimefellerWiki>
+	<DubsModsDiscord>Dubs Modları Discord</DubsModsDiscord>
+</LanguageData>

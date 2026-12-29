@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Oil drilling -->
+  <OilDrilling.label>Petrol sondajı</OilDrilling.label>
+  <!-- EN: Drilling for oil is the first step to obtaining "black gold". -->
+  <OilDrilling.description>Sondaj, "Siyah altın" elde etme yolundaki ilk adımdır.</OilDrilling.description>
+
+  <!-- EN: Deep oil wells -->
+  <DeepOilWells.label>Derin petrol kuyuları</DeepOilWells.label>
+  <!-- EN: Drill deeper boreholes to gain access to new, larger oil reservoirs. -->
+  <DeepOilWells.description>Yeni ve daha geniş petrol rezervlerine erişmek için daha derine kaz.</DeepOilWells.description>
+
+  <!-- EN: Chemfuel refining -->
+  <ChemfuelRefining.label>Kimyakıt rafine etme</ChemfuelRefining.label>
+  <!-- EN: Refine crude oil into chemfuel, which must be stored in fuel tanks. -->
+  <ChemfuelRefining.description>Ham petrolü kimyakıta çevir. Yakıt tanklarında depolanmalıdır.</ChemfuelRefining.description>
+
+  <!-- EN: Neutroamine production -->
+  <NeutroamineProduction.label>Nötroamin üretimi</NeutroamineProduction.label>
+  <!-- EN: Produce neutroamine from chemfuel, used to manufacture medicines and drugs. -->
+  <NeutroamineProduction.description>Kimyakıt kullanarak nötroamin üret. Nötroamin, ilaç ve uyuşturucu üretiminde kullanılır.</NeutroamineProduction.description>
+  <!-- EN: Synthylene -->
+  <SynthyleneProduction.label>Sintilen</SynthyleneProduction.label>
+  <!-- EN: Produce one of the most generic building materials with many color variations: synthylene. It is derived from refined fuel. -->
+  <SynthyleneProduction.description>Sintilen; onlarca renk varyasyonuna sahip, en ünlü yapı malzemelerinden birisi. Rafine edilmiş yakıttan meydana gelir.</SynthyleneProduction.description>
+
+  <!-- EN: Napalm -->
+  <Napalm.label>Napalm</Napalm.label>
+  <!-- EN: Allows the production of a flammable, sticky jelly for incendiary bombs. It is made of fuel thickened with synthylene. -->
+  <Napalm.description>Yanıcı ve yapışkan, jel formundaki yangın çıkarıcı bombalar üretmeye olanak tanır. Sintilen ile yoğuşturulan yakıttan meydana gelir.</Napalm.description>
+
+  <!-- EN: Artificial floors -->
+  <ArtificialFloors.label>Muşamba</ArtificialFloors.label>
+  <!-- EN: Production of linoleum from synthylene. -->
+  <ArtificialFloors.description>Sintilen kullanarak muşamba üret.</ArtificialFloors.description>
+
+  <!-- EN: Synthylene components -->
+  <SynthyleneComponents.label>Sintilen bileşeni</SynthyleneComponents.label>
+  <!-- EN: Manufacture components using synthylene, reducing your steel consumption. -->
+  <SynthyleneComponents.description>Çelik tüketimini azaltmak adına, sintilen kullanarak bileşen üret.</SynthyleneComponents.description>
+
+  <!-- EN: Advanced synthylene components -->
+  <SynthyleneAdvComponents.label>Gelişmiş sintilen bileşeni</SynthyleneAdvComponents.label>
+  <!-- EN: Manufacture advanced components using synthylene, reducing your steel consumption. -->
+  <SynthyleneAdvComponents.description>Çelik tüketimini azaltmak adına, sintilen kullanarak gelişmiş bileşen üret.</SynthyleneAdvComponents.description>
+
+  <!-- EN: Synthread production -->
+  <SynthreadProduction.label>Sentetik kumaş üretimi</SynthreadProduction.label>
+  <!-- EN: Allows the production of synthread from chemfuel. -->
+  <SynthreadProduction.description>Kimyakıt kullanarak sentetik kumaş üretimini öğren.</SynthreadProduction.description>
+
+  <!-- EN: Synthamide -->
+  <SynthamideProduction.label>Sintamid</SynthamideProduction.label>
+  <!-- EN: Allows the production of synthamide. Synthamide fibers are strong, heat-resistant synthetic fibers that can be used to make very durable clothing or further processed into a strong composite material. -->
+  <SynthamideProduction.description>Sintamid üretimini öğren. Sintamid lifleri güçlü ve ateşe dayanıklıdır. Sintamid, çok dayanıklı kıyafetler üretmek veya işlenerek güçlü bir kompozit materyal oluşturmak için kullanılabilir.</SynthamideProduction.description>
+
+  <!-- EN: Synthamide composite -->
+  <SynthamideCompositeProduction.label>Sintamid kompozitler</SynthamideCompositeProduction.label>
+  <!-- EN: Allows the production of synthamide composite. This material is a very strong yet lightweight composite primarily used in aerospace. Additional incorporation of polymer and aramid fibers makes this composite fire-resistant. -->
+  <SynthamideCompositeProduction.description>Sintamid kompozitlerin üretimini öğren. Bu materyal çok güçlü olmasına rağmen aşırı hafiftir ve genel olarak havacılıkta kullanılır. Polimer ve aramid liflerinin eklenmesiyle bu kompozit ateşe dayanıklı hale gelir.</SynthamideCompositeProduction.description>
+  <!-- EN: Synthamide composite -->
+  <SynthamideCompositeProduction.discoveredLetterTitle>Sintamid kompozitler</SynthamideCompositeProduction.discoveredLetterTitle>
+  <!-- EN: You can now produce synthamide composite! Craft uncured composite at a workbench. Then build an autoclave and fill it with the uncured composite. The synthamide composite will cure inside the autoclave and can then be used. -->
+  <SynthamideCompositeProduction.discoveredLetterText>Artık sintamid kompozitler üretebilirsin! Kullanılabilir hale getirmek için kürlenmemiş kompoziti çalışma tezgahından üret ve bir otoklav kullanarak onu kürle.</SynthamideCompositeProduction.discoveredLetterText>
+
+  <!-- EN: Plasteel production -->
+  <PlasteelProduction.label>Çelastik üretimi</PlasteelProduction.label>
+  <!-- EN: Gain the knowledge of how to manufacture plasteel. -->
+  <PlasteelProduction.description>Çelastiğin nasıl üretildiğini öğren.</PlasteelProduction.description>
+  <!-- EN: Plasteel -->
+  <PlasteelProduction.discoveredLetterTitle>Çelastik</PlasteelProduction.discoveredLetterTitle>
+  <!-- EN: You can now produce plasteel! Craft uncured plasteel at a workbench. Then build an autoclave and fill it with the uncured plasteel. The plasteel will cure inside the autoclave and can then be used. -->
+  <PlasteelProduction.discoveredLetterText>Artık çelastik üretebilirsin! Kullanılabilir hale getirmek için kürlenmemiş çelastiği çalışma tezgahından üret ve bir otoklav kullanarak onu kürle.</PlasteelProduction.discoveredLetterText>
+
+  <!-- EN: Hyperweave production -->
+  <HyperweaveProduction.label>Hiperkumaş üretimi</HyperweaveProduction.label>
+  <!-- EN: Gain the knowledge of how to manufacture hyperweave. -->
+  <HyperweaveProduction.description>Hiperkumaşın nasıl üretildiğini öğren.</HyperweaveProduction.description>
+
+</LanguageData>

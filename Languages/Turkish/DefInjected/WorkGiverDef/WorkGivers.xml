@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: empty autoclave -->
+  <EmptyAutoclave.label>Otoklavı boşalt</EmptyAutoclave.label>
+  <!-- EN: empty autoclave -->
+  <EmptyAutoclave.verb>Boşalt</EmptyAutoclave.verb>
+  <!-- EN: emptying autoclave -->
+  <EmptyAutoclave.gerund>Otoklavı boşaltıyor</EmptyAutoclave.gerund>
+
+  <!-- EN: fill autoclave -->
+  <FillAutoclave.label>Otoklavı doldur</FillAutoclave.label>
+  <!-- EN: fill autoclave -->
+  <FillAutoclave.verb>Doldur</FillAutoclave.verb>
+  <!-- EN: filling autoclave -->
+  <FillAutoclave.gerund>Otoklavı dolduruyor</FillAutoclave.gerund>
+
+  <!-- EN: clean oil -->
+  <CleanOil.label>Petrol lekesini sil</CleanOil.label>
+  <!-- EN: clean oil -->
+  <CleanOil.verb>Sil</CleanOil.verb>
+  <!-- EN: cleaning oil -->
+  <CleanOil.gerund>Petrol lekesini siliyor</CleanOil.gerund>
+
+  <!-- EN: supervise drilling -->
+  <SuperviseDrilling.label>Sondajı denetle</SuperviseDrilling.label>
+  <!-- EN: supervise -->
+  <SuperviseDrilling.verb>Sondajı denetle</SuperviseDrilling.verb>
+  <!-- EN: supervising -->
+  <SuperviseDrilling.gerund>Denetliyor</SuperviseDrilling.gerund>
+
+  <!-- EN: operate resource console -->
+  <OperateResourceConsole.label>Kaynak konsolunu kullan</OperateResourceConsole.label>
+  <!-- EN: operate -->
+  <OperateResourceConsole.verb>konsolu Kullan</OperateResourceConsole.verb>
+  <!-- EN: operating resource console -->
+  <OperateResourceConsole.gerund>Kaynak konsolunu kullanıyor</OperateResourceConsole.gerund>
+
+</LanguageData>

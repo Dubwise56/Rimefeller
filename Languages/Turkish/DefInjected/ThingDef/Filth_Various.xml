@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Oil slick -->
+  <FilthOil.label>Petrol lekesi</FilthOil.label>
+  <!-- EN: Oil slick on the ground. -->
+  <FilthOil.description>Yerdeki bir petrol lekesi.</FilthOil.description>
+
+</LanguageData>

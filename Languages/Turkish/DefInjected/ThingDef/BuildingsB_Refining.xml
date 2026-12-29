@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Chemfuel pump -->
+  <ChemfuelHopper.label>Kimyakıt pompası</ChemfuelHopper.label>
+  <!-- EN: Pumps chemfuel from fuel tanks into usable, sellable canisters. -->
+  <ChemfuelHopper.description>Kimyakıtı yakıt tankından dışarı, kullanılabilir ve satılabilir bidonlar halinde pompalar.</ChemfuelHopper.description>
+
+  <!-- EN: Chemfuel siphon -->
+  <ChemfuelSiphon.label>Kimyakıt sifonu</ChemfuelSiphon.label>
+  <!-- EN: An inlet that can be used to fill chemfuel into fuel tanks. -->
+  <ChemfuelSiphon.description>Kimyakıtı, yakıt tankına doldurmak için kullanılabilen bir giriş.</ChemfuelSiphon.description>
+
+  <!-- EN: Refinery loading bay -->
+  <RefineryLoadingBay.label>Rafineri yükleme noktası</RefineryLoadingBay.label>
+  <!-- EN: A loading bay for refineries. The refinery will drop its products here. -->
+  <RefineryLoadingBay.description>Rafineriler için bir yükleme noktası. Rafineriler ürettikleri ürünleri buraya bırakacaktır.</RefineryLoadingBay.description>
+
+  <!-- EN: Synthylene refiner -->
+  <SynthyleneRefiner.label>Sintilen rafinerisi</SynthyleneRefiner.label>
+  <!-- EN: Converts chemfuel into colored synthylene. Synthylene can be used as a building material or as an ingredient for components. -->
+  <SynthyleneRefiner.description>Kimyakıtı renkli sintilenlere dönüştürür. Sintilenler daha sonra yapı veya üretim malzemesi olarak kullanılabilir.</SynthyleneRefiner.description>
+  <!-- EN: Synthylene refiner (blueprint) -->
+  <SynthyleneRefiner_Blueprint.label>Sintilen rafinerisi (plan)</SynthyleneRefiner_Blueprint.label>
+  <!-- EN: Synthylene refiner (blueprint) -->
+  <SynthyleneRefiner_Blueprint_Install.label>Sintilen rafinerisi (plan)</SynthyleneRefiner_Blueprint_Install.label>
+  <!-- EN: Synthylene refiner (building) -->
+  <SynthyleneRefiner_Frame.label>Sintilen rafinerisi (inşa ediliyor)</SynthyleneRefiner_Frame.label>
+  <!-- EN: Converts chemfuel into colored synthylene. Synthylene can be used as a building material or as an ingredient for components. -->
+  <SynthyleneRefiner_Frame.description>Kimyakıtı renkli sintilenlere dönüştürür. Sintilenler daha sonra yapı veya üretim malzemesi olarak kullanılabilir.</SynthyleneRefiner_Frame.description>
+
+  <!-- EN: Napalm refiner -->
+  <NapalmRefiner.label>Napalm rafinerisi</NapalmRefiner.label>
+  <!-- EN: Converts chemfuel into napalm. Napalm is a flammable, sticky jelly used in incendiary bombs. -->
+  <NapalmRefiner.description>Kimyakıtı napalma dönüştürür. Napalm, yangın bombası üretiminde kullanılan yanıcı ve yapışkan bir jeldir.</NapalmRefiner.description>
+  <!-- EN: Napalm refiner (blueprint) -->
+  <NapalmRefiner_Blueprint.label>Napalm rafinerisi (plan)</NapalmRefiner_Blueprint.label>
+  <!-- EN: Napalm refiner (blueprint) -->
+  <NapalmRefiner_Blueprint_Install.label>Napalm rafinerisi (plan)</NapalmRefiner_Blueprint_Install.label>
+  <!-- EN: Napalm refiner (building) -->
+  <NapalmRefiner_Frame.label>Napalm rafinerisi (inşa ediliyor)</NapalmRefiner_Frame.label>
+  <!-- EN: Converts chemfuel into napalm. Napalm is a flammable, sticky jelly used in incendiary bombs. -->
+  <NapalmRefiner_Frame.description>Kimyakıtı napalma dönüştürür. Napalm, yangın bombası üretiminde kullanılan yanıcı ve yapışkan bir jeldir.</NapalmRefiner_Frame.description>
+
+  <!-- EN: Synthread refiner -->
+  <SynthreadRefiner.label>Sentetik kumaş rafinerisi</SynthreadRefiner.label>
+  <!-- EN: Converts chemfuel into synthread. Synthread is a synthetic material used for clothing. -->
+  <SynthreadRefiner.description>Kimyakıtı sentetik kumaşa dönüştürür. Sentetik kumaş, giysi üretiminde kullanılan bir materyaldir.</SynthreadRefiner.description>
+  <!-- EN: Synthread refiner (blueprint) -->
+  <SynthreadRefiner_Blueprint.label>Sentetik kumaş rafinerisi (plan)</SynthreadRefiner_Blueprint.label>
+  <!-- EN: Synthread refiner (blueprint) -->
+  <SynthreadRefiner_Blueprint_Install.label>Sentetik kumaş rafinerisi (plan)</SynthreadRefiner_Blueprint_Install.label>
+  <!-- EN: Synthread refiner (building) -->
+  <SynthreadRefiner_Frame.label>Sentetik kumaş rafinerisi (inşa ediliyor)</SynthreadRefiner_Frame.label>
+  <!-- EN: Converts chemfuel into synthread. Synthread is a synthetic material used for clothing. -->
+  <SynthreadRefiner_Frame.description>Kimyakıtı sentetik kumaşa dönüştürür. Sentetik kumaş, giysi üretiminde kullanılan bir materyaldir.</SynthreadRefiner_Frame.description>
+
+  <!-- EN: Synthamide refiner -->
+  <SynthamideRefiner.label>Sintamid rafinerisi</SynthamideRefiner.label>
+  <!-- EN: Converts chemfuel into synthamide. Synthamide is a synthetic fiber. -->
+  <SynthamideRefiner.description>Kimyakıtı sintamide dönüştürür. Sintamid, sentetik bir liftir.</SynthamideRefiner.description>
+  <!-- EN: Synthamide refiner (blueprint) -->
+  <SynthamideRefiner_Blueprint.label>Sintamid rafinerisi (plan)</SynthamideRefiner_Blueprint.label>
+  <!-- EN: Synthamide refiner (blueprint) -->
+  <SynthamideRefiner_Blueprint_Install.label>Sintamid rafinerisi (plan)</SynthamideRefiner_Blueprint_Install.label>
+  <!-- EN: Synthamide refiner (building) -->
+  <SynthamideRefiner_Frame.label>Sintamid rafinerisi (inşa ediliyor)</SynthamideRefiner_Frame.label>
+  <!-- EN: Converts chemfuel into synthamide. Synthamide is a synthetic fiber. -->
+  <SynthamideRefiner_Frame.description>Kimyakıtı sintamide dönüştürür. Sintamid, sentetik bir liftir.</SynthamideRefiner_Frame.description>
+
+  <!-- EN: Hyperweave refiner -->
+  <HyperweaveRefiner.label>Hiper kumaş rafinerisi</HyperweaveRefiner.label>
+  <!-- EN: Converts chemfuel into hyperweave. Hyperweave is an extremely durable synthetic fiber preferred for high-resistance clothing. -->
+  <HyperweaveRefiner.description>Kimyakıtı hiper kumaşa dönüştürür. Hiper kumaş, yüksek dayanıklılık gerektiren giysilerde tercih edilen son derece sağlam sentetik bir liftir.</HyperweaveRefiner.description>
+  <!-- EN: Hyperweave refiner (blueprint) -->
+  <HyperweaveRefiner_Blueprint.label>Hiper kumaş rafinerisi (plan)</HyperweaveRefiner_Blueprint.label>
+  <!-- EN: Hyperweave refiner (blueprint) -->
+  <HyperweaveRefiner_Blueprint_Install.label>Hiper kumaş rafinerisi (plan)</HyperweaveRefiner_Blueprint_Install.label>
+  <!-- EN: Hyperweave refiner (building) -->
+  <HyperweaveRefiner_Frame.label>Hiper kumaş rafinerisi (inşa ediliyor)</HyperweaveRefiner_Frame.label>
+  <!-- EN: Converts chemfuel into hyperweave. Hyperweave is an extremely durable synthetic fiber preferred for high-resistance clothing. -->
+  <HyperweaveRefiner_Frame.description>Kimyakıtı hiper kumaşa dönüştürür. Hiper kumaş, yüksek dayanıklılık gerektiren giysilerde tercih edilen son derece sağlam sentetik bir liftir.</HyperweaveRefiner_Frame.description>
+
+  <!-- EN: Neutroamine refiner -->
+  <NeutroamineRefiner.label>Nötroamin rafinerisi</NeutroamineRefiner.label>
+  <!-- EN: Converts chemfuel into neutroamine. Neutroamine is primarily used to manufacture medicine. -->
+  <NeutroamineRefiner.description>Kimyakıtı nötroamine dönüştürür. Nötroamin öncelikle ilaç üretiminde kullanılır.</NeutroamineRefiner.description>
+  <!-- EN: Neutroamine refiner (blueprint) -->
+  <NeutroamineRefiner_Blueprint.label>Nötroamin rafinerisi (plan)</NeutroamineRefiner_Blueprint.label>
+  <!-- EN: Neutroamine refiner (blueprint) -->
+  <NeutroamineRefiner_Blueprint_Install.label>Nötroamin rafinerisi (plan)</NeutroamineRefiner_Blueprint_Install.label>
+  <!-- EN: Neutroamine refiner (building) -->
+  <NeutroamineRefiner_Frame.label>Nötroamin rafinerisi (inşa ediliyor)</NeutroamineRefiner_Frame.label>
+  <!-- EN: Converts chemfuel into neutroamine. Neutroamine is primarily used to manufacture medicine. -->
+  <NeutroamineRefiner_Frame.description>Kimyakıtı nötroamine dönüştürür. Nötroamin öncelikle ilaç üretiminde kullanılır.</NeutroamineRefiner_Frame.description>
+
+  <!-- EN: Autoclave -->
+  <Autoclave.label>Otoklav</Autoclave.label>
+  <!-- EN: Through thermal treatment, this autoclave cures plasteel or processes synthamide composite into its final product. -->
+  <Autoclave.description>Bu otoklav, termal yöntemlerle çelastik kürlemede veya sintamid kompozit işlemede kullanılır.</Autoclave.description>
+  <!-- EN: Autoclave (blueprint) -->
+  <Autoclave_Blueprint.label>Otoklav (plan)</Autoclave_Blueprint.label>
+  <!-- EN: Autoclave (blueprint) -->
+  <Autoclave_Blueprint_Install.label>Otoklav (plan)</Autoclave_Blueprint_Install.label>
+  <!-- EN: Autoclave (building) -->
+  <Autoclave_Frame.label>Otoklav (inşa ediliyor)</Autoclave_Frame.label>
+  <!-- EN: Through thermal treatment, this autoclave cures plasteel or processes synthamide composite into its final product. -->
+  <Autoclave_Frame.description>Bu otoklav, termal yöntemlerle çelastik kürlemede veya sintamid kompozit işlemede kullanılır.</Autoclave_Frame.description>
+
+</LanguageData>

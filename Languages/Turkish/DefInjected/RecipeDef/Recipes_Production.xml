@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: RefiningStub -->
+  <Make_RefiningStub.label>RefiningStub</Make_RefiningStub.label>
+  <!-- EN: bah -->
+  <Make_RefiningStub.description>bah</Make_RefiningStub.description>
+  <!-- EN:  -->
+  <Make_RefiningStub.jobString></Make_RefiningStub.jobString>
+
+  <!-- EN: make napalm -->
+  <Make_Napalm.label>Napalm üret</Make_Napalm.label>
+  <!-- EN: Make a batch of napalm by combining fuel and synthylene. -->
+  <Make_Napalm.description>Sintilen ve yakıtı birleştirip bir yığın napalm üret.</Make_Napalm.description>
+  <!-- EN: Making napalm. -->
+  <Make_Napalm.jobString>Napalm üretiliyor.</Make_Napalm.jobString>
+
+  <!-- EN: make synthylene component -->
+  <Make_ComponentIndustrialPlastic.label>Sintilen bileşeni üret</Make_ComponentIndustrialPlastic.label>
+  <!-- EN: Make a synthylene component. -->
+  <Make_ComponentIndustrialPlastic.description>Sintilen bileşeni üret.</Make_ComponentIndustrialPlastic.description>
+  <!-- EN: Making synthylene component. -->
+  <Make_ComponentIndustrialPlastic.jobString>Sintilen bileşeni üretiliyor.</Make_ComponentIndustrialPlastic.jobString>
+
+  <!-- EN: make synthylene component x5 -->
+  <Make_ComponentIndustrialPlasticX5.label>5x sintilen bileşeni üret</Make_ComponentIndustrialPlasticX5.label>
+  <!-- EN: Make 5 synthylene components. -->
+  <Make_ComponentIndustrialPlasticX5.description>5 adet sintilen bileşeni üret.</Make_ComponentIndustrialPlasticX5.description>
+  <!-- EN: Making synthylene component. -->
+  <Make_ComponentIndustrialPlasticX5.jobString>Sintilen bileşeni üretiliyor.</Make_ComponentIndustrialPlasticX5.jobString>
+
+  <!-- EN: make advanced synthylene component -->
+  <Make_ComponentSpacerSynthylene.label>Gelişmiş sintilen bileşeni üret</Make_ComponentSpacerSynthylene.label>
+  <!-- EN: Make an advanced synthylene component. -->
+  <Make_ComponentSpacerSynthylene.description>Gelişmiş sintilen bileşeni üret.</Make_ComponentSpacerSynthylene.description>
+  <!-- EN: Making advanced synthylene component. -->
+  <Make_ComponentSpacerSynthylene.jobString>Gelişmiş sintilen bileşeni üretiliyor.</Make_ComponentSpacerSynthylene.jobString>
+
+  <!-- EN: make plasteel -->
+  <Make_PlasteelComposite.label>Çelastik üret</Make_PlasteelComposite.label>
+  <!-- EN: Make plasteel. -->
+  <Make_PlasteelComposite.description>Çelastik üret.</Make_PlasteelComposite.description>
+  <!-- EN: Making plasteel. -->
+  <Make_PlasteelComposite.jobString>Çelastik üretiliyor.</Make_PlasteelComposite.jobString>
+
+  <!-- EN: make synthamide composite -->
+  <Make_SynthamideComposite.label>Sintamid kompozit üret</Make_SynthamideComposite.label>
+  <!-- EN: Make synthamide composite. -->
+  <Make_SynthamideComposite.description>Sintamid kompozit üret.</Make_SynthamideComposite.description>
+  <!-- EN: Making synthamide composite. -->
+  <Make_SynthamideComposite.jobString>Sintamid kompozit üretiliyor.</Make_SynthamideComposite.jobString>
+
+</LanguageData>

@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Napalm shell -->
+  <Shell_Napalm.label>Napalm havan mermisi</Shell_Napalm.label>
+  <!-- EN: A shell filled with napalm and a small bursting charge. Can be fired from mortars. Explodes when damaged. -->
+  <Shell_Napalm.description>Napalm ve küçük bir ateşleyiciyle doldurulmuş bir havan mermisi. Havan kullanılarak ateşlenebilir. Hasar aldığında patlar.</Shell_Napalm.description>
+
+  <!-- EN: napalm shell -->
+  <Bullet_Shell_Napalm.label>Napalm havan mermisi</Bullet_Shell_Napalm.label>
+
+  <!-- EN: napalm -->
+  <Napalm.label>Napalm</Napalm.label>
+  <!-- EN: Flammable sticky jelly used in incendiary bombs, consisting of chemfuel thickened with synthylene. -->
+  <Napalm.description>Sintilen ile yoğunlaştırılmış kimyakıttan oluşan, yangın bombalarında kullanılan yanıcı ve yapışkan bir jel.</Napalm.description>
+
+  <!-- EN: oil barrel -->
+  <OilBarrel.label>Petrol varili</OilBarrel.label>
+  <!-- EN: A barrel filled with crude oil, can be dumped, burned, or refined. -->
+  <OilBarrel.description>Ham petrolle dolu bir varil. Boşaltılabilir, yakılabilir veya rafine edilebilir.</OilBarrel.description>
+
+  <!-- EN: uncured plasteel -->
+  <UncuredPlasteel.label>Kürlenmemiş çelastik</UncuredPlasteel.label>
+  <!-- EN: Uncured plasteel, must be cured in the autoclave. -->
+  <UncuredPlasteel.description>Kürlenmemiş çelastik. Otoklav kullanılarak kürlenmesi gerekiyor.</UncuredPlasteel.description>
+
+  <!-- EN: synthamide -->
+  <Synthamide.label>Sintamid</Synthamide.label>
+  <!-- EN: Synthamide fibers are heat-resistant and strong synthetic fibers. They can be used to make very durable clothing or to manufacture high-strength composite materials. -->
+  <Synthamide.description>Sintamid lifleri güçlü ve ateşe dayanıklıdır. Sintamid, çok dayanıklı kıyafetler üretmek veya işlenerek güçlü bir kompozit materyal oluşturmak için kullanılabilir.</Synthamide.description>
+
+  <!-- EN: synthylene -->
+  <Synthylene.label>Sintilen</Synthylene.label>
+  <!-- EN: A synthetic building material. -->
+  <Synthylene.description>Sentetik bir inşaat malzemesi.</Synthylene.description>
+  <!-- EN: synthylene -->
+  <Synthylene.stuffProps.stuffAdjective>Sintilen</Synthylene.stuffProps.stuffAdjective>
+
+  <!-- EN: uncured composite -->
+  <UncuredComposite.label>Kürlenmemiş sintamid kompozit</UncuredComposite.label>
+  <!-- EN: Uncured synthamide composite, must be cured in the autoclave. -->
+  <UncuredComposite.description>Kürlenmemiş sintamid bir kompozit. Otoklav kullanılarak kürlenmeli.</UncuredComposite.description>
+
+  <!-- EN: synthamide composite -->
+  <FiberComposite.label>Sintamid kompozit</FiberComposite.label>
+  <!-- EN: Synthamide composite is a high-strength, lightweight, fireproof spacer-tech composite material consisting of a polymer matrix reinforced with aramid fibers. -->
+  <FiberComposite.description>Sintamid kompozitler çok dayanıklı, aşırı hafif ve ateşe dayanıklı havacılıkta kullanılan kompozit materyallerdir.</FiberComposite.description>
+  <!-- EN: synthamide composite -->
+  <FiberComposite.stuffProps.stuffAdjective>Sintamid kompozit</FiberComposite.stuffProps.stuffAdjective>
+
+</LanguageData>

@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <CE_FsxProduction.label>FSX rafine etme</CE_FsxProduction.label>
+  <!-- EN: Produce a fuel-based FSX product, useful for explosives and some weapons. -->
+  <CE_FsxProduction.description>Yakıt tabanlı FSX ürünü üret, Patlayıcılar ve bazı silahlar için işe yarar.</CE_FsxProduction.description>
+
+</LanguageData>
